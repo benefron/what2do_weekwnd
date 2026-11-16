@@ -15,6 +15,10 @@
     "lat": null,
     "lng": null
   },
+  "AFAS Dome (formerly Sportpaleis) Antwerp België": {
+    "lat": null,
+    "lng": null
+  },
   "AFAS Dome Antwerp België": {
     "lat": 51.2311025,
     "lng": 4.4412828
@@ -171,6 +175,10 @@
     "lat": 51.1943524,
     "lng": 4.4329972
   },
+  "Bilzen België": {
+    "lat": 50.8707787,
+    "lng": 5.5181089
+  },
   "Blegny-Mine Blegny België": {
     "lat": 50.6871017,
     "lng": 5.7243044
@@ -247,15 +255,27 @@
     "lat": 51.0691975,
     "lng": 3.1039876
   },
+  "Brussels Army MWR community centre Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Brussels België": {
     "lat": 50.8467372,
     "lng": 4.352493
+  },
+  "Brussels Expo Brussels België": {
+    "lat": 50.8998743,
+    "lng": 4.3378542
   },
   "Brussels Expo, Palais 2 Brussels België": {
     "lat": null,
     "lng": null
   },
   "Brussels city centre (Grand-Place, Bourse, Marché aux Poissons) Brussels België": {
+    "lat": null,
+    "lng": null
+  },
+  "Brussels city centre (Grand-Place, Place Poelaert, Place de la Bourse, Vismet) Brussels België": {
     "lat": null,
     "lng": null
   },
@@ -383,6 +403,10 @@
     "lat": 50.9631107,
     "lng": 5.1466075
   },
+  "Design Museum Brussels Brussels België": {
+    "lat": 50.8976599,
+    "lng": 4.3413109
+  },
   "Deutsche Schule Brüssel Wezembeek-Oppem België": {
     "lat": 50.8519556,
     "lng": 4.4924765
@@ -494,6 +518,10 @@
   "Freÿr 12, 5540 Hastière": {
     "lat": 50.2249873,
     "lng": 4.8871448
+  },
+  "Gaasbeek (Lennik) België": {
+    "lat": 50.7998868,
+    "lng": 4.1890089
   },
   "Gent": {
     "lat": 51.0538286,
@@ -627,6 +655,10 @@
     "lat": 51.2522021,
     "lng": 2.9757048
   },
+  "Kasteel van Gaasbeek / Domein Groenenberg Gaasbeek (Lennik) België": {
+    "lat": null,
+    "lng": null
+  },
   "Kasteel van Gaasbeek Gaasbeek (Lennik) België": {
     "lat": 50.7965012,
     "lng": 4.1970478
@@ -711,6 +743,10 @@
     "lat": 50.8839494,
     "lng": 4.2993629
   },
+  "Landcommanderij Alden Biesen Bilzen België": {
+    "lat": null,
+    "lng": null
+  },
   "Le Grognon (confluence Sambre-Meuse) Namur België": {
     "lat": null,
     "lng": null
@@ -726,6 +762,10 @@
   "Leuvensesteenweg 13, 3080 Tervuren": {
     "lat": 50.8293803,
     "lng": 4.5177804
+  },
+  "Liege België": {
+    "lat": 50.4708135,
+    "lng": 5.7735658
   },
   "Lienauwstraat 3, 8640 Oostvleteren (Vleteren)": {
     "lat": null,
@@ -943,6 +983,10 @@
     "lat": null,
     "lng": null
   },
+  "Place d'Armes / Place de l'Ange / Place Maurice Servais Namur België": {
+    "lat": null,
+    "lng": null
+  },
   "Place d'Armes Namur België": {
     "lat": 50.4631583,
     "lng": 4.8674741
@@ -951,9 +995,17 @@
     "lat": 50.8950214,
     "lng": 4.3414208
   },
+  "Place de la Cathedrale Liege België": {
+    "lat": 50.6406903,
+    "lng": 5.5715938
+  },
   "Place de la Cathédrale Liège België": {
     "lat": 50.6406903,
     "lng": 5.5715938
+  },
+  "Place du Marche / Place Saint-Lambert / Place de la Cathedrale Liege België": {
+    "lat": null,
+    "lng": null
   },
   "Plaine de la Sarte 1, 4500 Huy": {
     "lat": 50.5144063,
@@ -1380,6 +1432,14 @@
     "lng": 5.3975219
   },
   "Various Brussels cinemas Brussels België": {
+    "lat": null,
+    "lng": null
+  },
+  "Various Brussels museums (BELvue, Centre Jules Verne) Brussels België": {
+    "lat": null,
+    "lng": null
+  },
+  "Various Brussels venues Brussels België": {
     "lat": null,
     "lng": null
   },
