@@ -1,4 +1,8 @@
 {
+  "'s-Hertogenbosch area (near Belgian border, check relevance) België": {
+    "lat": null,
+    "lng": null
+  },
   "A. De Baeckestraat 12, 8200 Sint-Michiels (Brugge)": {
     "lat": null,
     "lng": null
@@ -22,6 +26,10 @@
   "AFAS Dome Antwerp België": {
     "lat": 51.2311025,
     "lng": 4.4412828
+  },
+  "Aalst België": {
+    "lat": 50.9383226,
+    "lng": 4.0392147
   },
   "Aarsele, 8700 Tielt": {
     "lat": 50.9845,
@@ -235,6 +243,22 @@
     "lat": 50.8330975,
     "lng": 4.3449192
   },
+  "Bourse / Beurs Brussels België": {
+    "lat": 50.8479283,
+    "lng": 4.3490878
+  },
+  "Box120, Laeken Brussels België": {
+    "lat": null,
+    "lng": null
+  },
+  "Bozar Brussels België": {
+    "lat": 50.8436929,
+    "lng": 4.3598098
+  },
+  "Bozar – Henry Le Boeuf Hall Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Bredabaan 967, 2930 Brasschaat": {
     "lat": 51.3199034,
     "lng": 4.5188752
@@ -263,11 +287,23 @@
     "lat": 50.8467372,
     "lng": 4.352493
   },
+  "Brussels Expo / various Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Brussels Expo Brussels België": {
     "lat": 50.8998743,
     "lng": 4.3378542
   },
   "Brussels Expo, Palais 2 Brussels België": {
+    "lat": null,
+    "lng": null
+  },
+  "Brussels Museums / cultural venues Brussels België": {
+    "lat": null,
+    "lng": null
+  },
+  "Brussels Museums venue Brussels België": {
     "lat": null,
     "lng": null
   },
@@ -298,6 +334,14 @@
   "Capitole Gent Ghent België": {
     "lat": 51.0481106,
     "lng": 3.7321395
+  },
+  "Centre Culturel d'Auderghem Brussels België": {
+    "lat": 50.8171267,
+    "lng": 4.4272913
+  },
+  "Centre-ville Gembloux België": {
+    "lat": null,
+    "lng": null
   },
   "Centrum Aalter Aalter België": {
     "lat": 51.0824954,
@@ -339,6 +383,10 @@
     "lat": 50.176708,
     "lng": 5.927026
   },
+  "Château de Tihange Huy België": {
+    "lat": 50.5270962,
+    "lng": 5.2592804
+  },
   "Cinquantenaire Park Brussels België": {
     "lat": 50.8410369,
     "lng": 4.3934924
@@ -346,6 +394,14 @@
   "Circus Bruul Geel België": {
     "lat": 51.1638444,
     "lng": 5.0416396
+  },
+  "Circus tent venue 's-Hertogenbosch area (near Belgian border, check relevance) België": {
+    "lat": null,
+    "lng": null
+  },
+  "City centre (Bourse, Grand-Place area) Brussels België": {
+    "lat": null,
+    "lng": null
   },
   "City centre (Grand-Place to Sainte-Catherine) Brussels België": {
     "lat": null,
@@ -364,6 +420,10 @@
     "lng": null
   },
   "City centre (Sint-Baafsplein to Korenmarkt) Ghent België": {
+    "lat": null,
+    "lng": null
+  },
+  "City centre Aalst België": {
     "lat": null,
     "lng": null
   },
@@ -386,6 +446,10 @@
   "Colline du Mardasson 5, 6600 Bastogne": {
     "lat": 50.0106069,
     "lng": 5.7392487
+  },
+  "Concert Noble Brussels België": {
+    "lat": 50.8423967,
+    "lng": 4.3731135
   },
   "Cour des Mineurs, 4000 Liège": {
     "lat": 50.6471815,
@@ -495,6 +559,10 @@
     "lat": 50.8096462,
     "lng": 4.3260748
   },
+  "Forest National / ING Arena Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Forest National / Vorst Nationaal Brussels België": {
     "lat": 50.8096462,
     "lng": 4.3260748
@@ -522,6 +590,10 @@
   "Gaasbeek (Lennik) België": {
     "lat": 50.7998868,
     "lng": 4.1890089
+  },
+  "Gembloux België": {
+    "lat": 50.5597273,
+    "lng": 4.6943126
   },
   "Gent": {
     "lat": 51.0538286,
@@ -551,9 +623,21 @@
     "lat": 51.3589854,
     "lng": 3.3503698
   },
+  "Grand-Place / Bourse / Marché aux Poissons Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Grand-Place / Place De Brouckère Brussels België": {
     "lat": null,
     "lng": null
+  },
+  "Grand-Place / Place Verte Huy België": {
+    "lat": null,
+    "lng": null
+  },
+  "Grand-Place Mons België": {
+    "lat": 50.4544643,
+    "lng": 3.9522767
   },
   "Grand-Place, 7000 Mons": {
     "lat": 50.4544643,
@@ -564,6 +648,10 @@
     "lng": 3.7207652
   },
   "Groenplaats & Grote Markt Antwerp België": {
+    "lat": null,
+    "lng": null
+  },
+  "Groenplaats and city centre squares Antwerp België": {
     "lat": null,
     "lng": null
   },
@@ -583,6 +671,10 @@
     "lat": 50.8669637,
     "lng": 5.2731037
   },
+  "Hernen (near border, NL) België": {
+    "lat": null,
+    "lng": null
+  },
   "Hidrodoe Herentals België": {
     "lat": 51.1924972,
     "lng": 4.8134498
@@ -594,6 +686,10 @@
   "Historic centre of Bruges Bruges België": {
     "lat": 51.2101679,
     "lng": 3.2270891
+  },
+  "Historic city centre (Korenmarkt, Sint-Baafsplein etc.) Ghent België": {
+    "lat": null,
+    "lng": null
   },
   "Historic city centre Brussels België": {
     "lat": null,
@@ -654,6 +750,10 @@
   "Kapelstraat, 8450 Bredene": {
     "lat": 51.2522021,
     "lng": 2.9757048
+  },
+  "Kasteel Hernen Hernen (near border, NL) België": {
+    "lat": null,
+    "lng": null
   },
   "Kasteel van Gaasbeek / Domein Groenenberg Gaasbeek (Lennik) België": {
     "lat": null,
@@ -779,6 +879,10 @@
     "lat": 50.645898,
     "lng": 5.5680846
   },
+  "Location varies (Brussels) Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Lotto Arena Antwerp België": {
     "lat": 51.2301227,
     "lng": 4.4418497
@@ -883,6 +987,14 @@
     "lat": 50.9864814,
     "lng": 5.0650331
   },
+  "Online Online België": {
+    "lat": 51.2372119,
+    "lng": 4.444058
+  },
+  "Online, 0000, Online": {
+    "lat": null,
+    "lng": null
+  },
   "Ooidonkdreef 9, 9800 Deinze": {
     "lat": 51.001469,
     "lng": 3.5838205
@@ -931,6 +1043,10 @@
     "lat": 50.8454886,
     "lng": 4.3622004
   },
+  "Parc de Ciney Ciney België": {
+    "lat": 50.3108457,
+    "lng": 5.1167556
+  },
   "Parc de Forest, 1190 Vorst": {
     "lat": 50.8240781,
     "lng": 4.3335968
@@ -975,6 +1091,14 @@
     "lat": 50.4592745,
     "lng": 4.8836619
   },
+  "Place Eugène Flagey Brussels België": {
+    "lat": 50.8278557,
+    "lng": 4.372152
+  },
+  "Place Peter Benoit Brussels België": {
+    "lat": 50.8965031,
+    "lng": 4.387886
+  },
   "Place Saint-Lambert Liège België": {
     "lat": 50.6447297,
     "lng": 5.5730821
@@ -983,7 +1107,15 @@
     "lat": null,
     "lng": null
   },
+  "Place Sainte-Catherine Brussels België": {
+    "lat": 50.8507305,
+    "lng": 4.3476948
+  },
   "Place d'Armes / Place de l'Ange / Place Maurice Servais Namur België": {
+    "lat": null,
+    "lng": null
+  },
+  "Place d'Armes / Place de l'Ange Namur België": {
     "lat": null,
     "lng": null
   },
@@ -1004,6 +1136,14 @@
     "lng": 5.5715938
   },
   "Place du Marche / Place Saint-Lambert / Place de la Cathedrale Liege België": {
+    "lat": null,
+    "lng": null
+  },
+  "Place du Marché / Place Saint-Lambert / Place de la Cathédrale Liège België": {
+    "lat": null,
+    "lng": null
+  },
+  "Place du Marché / Place Saint-Lambert Liège België": {
     "lat": null,
     "lng": null
   },
@@ -1451,6 +1591,10 @@
     "lat": null,
     "lng": null
   },
+  "Various theatres and cultural centres Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Veldegem, 8210 Zedelgem": {
     "lat": 51.1048944,
     "lng": 3.1606518
@@ -1494,6 +1638,10 @@
   "Walibi Belgium Wavre België": {
     "lat": 50.6988062,
     "lng": 4.5899191
+  },
+  "Waterstones Brussels Brussels België": {
+    "lat": 50.8348438,
+    "lng": 4.3563249
   },
   "Wervik België": {
     "lat": 50.7782244,
