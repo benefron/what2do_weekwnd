@@ -187,6 +187,10 @@
     "lat": 50.8707787,
     "lng": 5.5181089
   },
+  "Binche België": {
+    "lat": 50.4103004,
+    "lng": 4.165163
+  },
   "Blegny-Mine Blegny België": {
     "lat": 50.6871017,
     "lng": 5.7243044
@@ -279,6 +283,10 @@
     "lat": 51.0691975,
     "lng": 3.1039876
   },
+  "Brussels (Wezembeek-Oppem) België": {
+    "lat": 50.8314872,
+    "lng": 4.516532
+  },
   "Brussels Army MWR community centre Brussels België": {
     "lat": null,
     "lng": null
@@ -339,9 +347,17 @@
     "lat": 50.8171267,
     "lng": 4.4272913
   },
+  "Centre culturel Rixensart België": {
+    "lat": 50.7157931,
+    "lng": 4.5001083
+  },
   "Centre-ville Gembloux België": {
     "lat": null,
     "lng": null
+  },
+  "Centre-ville Namur België": {
+    "lat": 50.461834,
+    "lng": 4.8652854
   },
   "Centrum Aalter Aalter België": {
     "lat": 51.0824954,
@@ -443,6 +459,10 @@
     "lat": null,
     "lng": null
   },
+  "City centre squares Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Colline du Mardasson 5, 6600 Bastogne": {
     "lat": 50.0106069,
     "lng": 5.7392487
@@ -526,6 +546,10 @@
   "Euro Space Center Transinne België": {
     "lat": 50.0077008,
     "lng": 5.2203606
+  },
+  "European Communities Club Brussels (Wezembeek-Oppem) België": {
+    "lat": null,
+    "lng": null
   },
   "Familiepark De Sierk De Haan België": {
     "lat": 51.2546904,
@@ -643,6 +667,10 @@
     "lat": 50.4544643,
     "lng": 3.9522767
   },
+  "Gravensteen (Castle of the Counts) Ghent België": {
+    "lat": null,
+    "lng": null
+  },
   "Gravensteen Ghent België": {
     "lat": 51.0571809,
     "lng": 3.7207652
@@ -696,6 +724,10 @@
     "lng": null
   },
   "Historic city centre Ghent België": {
+    "lat": null,
+    "lng": null
+  },
+  "Historic town centre Binche België": {
     "lat": null,
     "lng": null
   },
@@ -1458,6 +1490,10 @@
   "Sint-Pietersplein 14, 9000 Ghent": {
     "lat": 51.0413362,
     "lng": 3.7270725
+  },
+  "Sint-Salvatorskathedraal area Bruges België": {
+    "lat": null,
+    "lng": null
   },
   "Sint-Veerleplein 11, 9000 Gent": {
     "lat": 51.0571809,
