@@ -174,13 +174,14 @@
   "00e22f619a": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Three-day Christmas celebration with market stalls, food and activities in central Zoutleeuw.",
+    "blurb_en": "Three-day Christmas celebration with market, food stands and entertainment for all ages.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market",
-      "food"
+      "food",
+      "music",
+      "christmas_market"
     ],
     "hash": "776da99d7d52",
     "indoor_outdoor": "outdoor",
@@ -189,8 +190,8 @@
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -574,7 +575,7 @@
   "0184e16237": {
     "age_max": 2,
     "age_min": 0,
-    "blurb_en": "Library workshop introducing babies and parents to books and early literacy.",
+    "blurb_en": "Library workshop introducing parents and babies (0-18 months) to sharing picture books together.",
     "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
@@ -586,7 +587,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Instructions in Dutch; Boekstart literacy programme.",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -616,7 +617,7 @@
   "01c81e17dc": {
     "age_max": 3,
     "age_min": 0,
-    "blurb_en": "Drop-in playgroup for toddlers and parents.",
+    "blurb_en": "Free drop-in playgroup where parents and toddlers meet and socialize.",
     "category": "playground_indoor",
     "confidence": "high",
     "family_relevant": true,
@@ -701,18 +702,18 @@
   "01ed39421c": {
     "age_max": 2,
     "age_min": 0,
-    "blurb_en": "Apply for Kids ID for children under 2.5 years at community center.",
+    "blurb_en": "Kids-ID card application service for children under 2.5 years at a family center.",
     "category": "other",
-    "confidence": "high",
-    "family_relevant": false,
+    "confidence": "low",
+    "family_relevant": true,
     "feature_tags": [],
     "hash": "69e809fb10fe",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
-    "is_special_event": true,
+    "is_special_event": false,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001",
+    "model": "claude-haiku-4-5-20251001+verify",
     "price_max_eur": 8,
     "price_min_eur": 8,
     "price_type": "paid",
@@ -2075,7 +2076,7 @@
   "056aa095d2": {
     "age_max": 12,
     "age_min": 6,
-    "blurb_en": "After-school face painting workshop for kids learning makeup techniques",
+    "blurb_en": "After-school face painting workshop teaching children makeup and character design.",
     "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
@@ -2205,12 +2206,12 @@
     "primary_language": "nl"
   },
   "05dc48841c": {
-    "age_max": 5,
-    "age_min": 0,
-    "blurb_en": "Parent workshop on toilet training with pediatrician and pelvic floor specialist.",
-    "category": "library_workshop",
-    "confidence": "medium",
-    "family_relevant": true,
+    "age_max": 99,
+    "age_min": 18,
+    "blurb_en": "Information session for parents about transitioning toddlers from diapers to toilet training",
+    "category": "other",
+    "confidence": "high",
+    "family_relevant": false,
     "feature_tags": [],
     "hash": "1371af5f603e",
     "indoor_outdoor": "indoor",
@@ -2337,7 +2338,7 @@
   "06334fcfb5": {
     "age_max": 6,
     "age_min": 2,
-    "blurb_en": "Indoor play event with ball pit, climbing structures and craft activities for toddlers",
+    "blurb_en": "Pop-up indoor play area for toddlers with ball pit, climbing course, construction materials, and crafts.",
     "category": "playground_indoor",
     "confidence": "high",
     "family_relevant": true,
@@ -3343,9 +3344,9 @@
   "089e13233d": {
     "age_max": 18,
     "age_min": 9,
-    "blurb_en": "Film about a boy learning to embrace identity and self-expression through his grandmother's unconditional acceptance.",
+    "blurb_en": "Drama film about a boy and his grandmother, exploring their special bond.",
     "category": "film",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "0181126bae3e",
@@ -3406,7 +3407,7 @@
   "08db4b7cdb": {
     "age_max": 6,
     "age_min": 3,
-    "blurb_en": "Magic show for young children with the mysterious Mister Mystère.",
+    "blurb_en": "Mystery-themed children's performance for toddlers and young children.",
     "category": "theatre_puppetry",
     "confidence": "low",
     "family_relevant": true,
@@ -4435,8 +4436,8 @@
   },
   "0bbd00666e": {
     "age_max": 99,
-    "age_min": 11,
-    "blurb_en": "Biographical film about Michael Jackson's life, music, and transformative impact.",
+    "age_min": 12,
+    "blurb_en": "Biographical film about Michael Jackson's life and legacy in popular music.",
     "category": "film",
     "confidence": "medium",
     "family_relevant": true,
@@ -5073,20 +5074,22 @@
   "0cdab8bf67": {
     "age_max": 18,
     "age_min": 8,
-    "blurb_en": "Free coding workshops teaching Scratch, Python, and Arduino to children.",
+    "blurb_en": "Free programming workshops for children and teens using Scratch, Python and Arduino.",
     "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [],
+    "feature_tags": [
+      "crafts"
+    ],
     "hash": "0b09c9a797bd",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": true,
-    "is_special_event": false,
+    "is_recurring_class": false,
+    "is_special_event": true,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -5581,10 +5584,10 @@
   },
   "0dad1b84e1": {
     "age_max": 99,
-    "age_min": 14,
-    "blurb_en": "Physical adaptation of 'Closer' exploring desire, honesty, and self-deception in intimate relationships.",
+    "age_min": 12,
+    "blurb_en": "Physical theatre reimagining of relationship drama exploring desire, honesty and self-deception",
     "category": "theatre_puppetry",
-    "confidence": "low",
+    "confidence": "medium",
     "family_relevant": false,
     "feature_tags": [],
     "hash": "f04209b75635",
@@ -5593,7 +5596,7 @@
     "is_special_event": true,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 16,
     "price_min_eur": 16,
     "price_type": "paid",
@@ -5847,13 +5850,13 @@
   "0e2750d078": {
     "age_max": 5,
     "age_min": 3,
-    "blurb_en": "Music and movement classes for kindergarteners featuring songs, instruments and dance exploration.",
+    "blurb_en": "Music classes for kindergarteners exploring instruments, singing and movement",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
       "music",
-      "crafts"
+      "dance"
     ],
     "hash": "081c48edb6f0",
     "indoor_outdoor": "indoor",
@@ -5994,20 +5997,20 @@
     "primary_language": "nl"
   },
   "0e6ef66e93": {
-    "age_max": 18,
-    "age_min": 5,
-    "blurb_en": "10-kilometer guided walk at a leisurely pace led by Marc Hooftman.",
+    "age_max": 99,
+    "age_min": 8,
+    "blurb_en": "10km guided walk at a leisurely 4.5 km/hour pace with stops, organized for seniors.",
     "category": "guided_tour",
-    "confidence": "medium",
-    "family_relevant": true,
+    "confidence": "low",
+    "family_relevant": false,
     "feature_tags": [],
     "hash": "c77baa22b893",
     "indoor_outdoor": "outdoor",
-    "is_recurring_class": false,
-    "is_special_event": true,
+    "is_recurring_class": true,
+    "is_special_event": false,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001",
+    "model": "claude-haiku-4-5-20251001+verify",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
@@ -6407,12 +6410,12 @@
   "0f3134aa8f": {
     "age_max": 15,
     "age_min": 3,
-    "blurb_en": "Event titled 'Le trésor de Barracuda' (The Barracuda's Treasure), multi-day activity details not specified.",
+    "blurb_en": "Pirate-treasure-themed children's performance at a Brussels community arts center.",
     "category": "theatre_puppetry",
     "confidence": "low",
     "family_relevant": true,
     "feature_tags": [
-      "treasure_hunt"
+      "puppet_show"
     ],
     "hash": "8018ba0c982c",
     "indoor_outdoor": "indoor",
@@ -6450,21 +6453,21 @@
   },
   "0f4b742c11": {
     "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Monthly memorial service for Welsh WWI soldiers with drinks and exhibition.",
-    "category": "other",
-    "confidence": "medium",
+    "age_min": 8,
+    "blurb_en": "Monthly memorial gathering for Welsh WWI soldiers with exhibition and refreshments.",
+    "category": "guided_tour",
+    "confidence": "low",
     "family_relevant": false,
     "feature_tags": [],
     "hash": "e4371f28e85c",
-    "indoor_outdoor": "outdoor",
-    "is_recurring_class": false,
+    "indoor_outdoor": "both",
+    "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "model": "claude-haiku-4-5-20251001+verify",
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -6528,28 +6531,6 @@
     "language_free": false,
     "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": null,
-    "price_min_eur": null,
-    "price_type": "unknown",
-    "primary_language": "nl"
-  },
-  "0f77738dea": {
-    "age_max": 6,
-    "age_min": 0,
-    "blurb_en": "Library story time session for young children.",
-    "category": "storytelling",
-    "confidence": "low",
-    "family_relevant": true,
-    "feature_tags": [
-      "stories"
-    ],
-    "hash": "7dde6c41921c",
-    "indoor_outdoor": "indoor",
-    "is_recurring_class": false,
-    "is_special_event": false,
-    "language_free": false,
-    "language_note": "Storytelling in Dutch.",
-    "model": "claude-haiku-4-5-20251001+verify",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
@@ -6755,13 +6736,12 @@
   "105c8e0283": {
     "age_max": 8,
     "age_min": 6,
-    "blurb_en": "Hands-on making workshops for grades 1-3 teaching building, repairing and technology skills.",
-    "category": "museum_workshop",
+    "blurb_en": "Workshop series for young children learning building skills through hands-on projects",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "crafts",
-      "science"
+      "crafts"
     ],
     "hash": "ff2f391714db",
     "indoor_outdoor": "indoor",
@@ -7383,10 +7363,10 @@
   "11f3f235a0": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Classical concert: Jan Caeyers and Kit Armstrong perform Beethoven compositions.",
+    "blurb_en": "Beethoven piano concerto conducted by Jan Caeyers, celebrating the composer's 200th anniversary.",
     "category": "music_concert",
     "confidence": "high",
-    "family_relevant": true,
+    "family_relevant": false,
     "feature_tags": [
       "music"
     ],
@@ -7394,7 +7374,7 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 39,
@@ -8067,9 +8047,9 @@
     "primary_language": "nl"
   },
   "13cd9babb7": {
-    "age_max": 99,
-    "age_min": 18,
-    "blurb_en": "Support group for dementia caregivers discussing nutrition and wellness",
+    "age_max": 18,
+    "age_min": 0,
+    "blurb_en": "Talk for dementia caregivers about nutrition and wellbeing in dementia care.",
     "category": "other",
     "confidence": "high",
     "family_relevant": false,
@@ -8077,12 +8057,12 @@
     "hash": "c6c9f6625461",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
-    "is_special_event": false,
+    "is_special_event": true,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -8129,20 +8109,20 @@
   "13e9e7177b": {
     "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Annual Christmas market with food, music, crafts, and activities.",
+    "blurb_en": "Evening Christmas market with Santa, music, food, and festive ambiance.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market",
       "food",
-      "music"
+      "music",
+      "christmas_market"
     ],
     "hash": "43f25901786a",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
@@ -8461,8 +8441,8 @@
   },
   "14b8ce50c4": {
     "age_max": 12,
-    "age_min": 2,
-    "blurb_en": "Indoor bouncy castle facility for children to jump, climb and slide.",
+    "age_min": 1,
+    "blurb_en": "Indoor bouncy castle paradise with climbing, sliding, and jumping attractions.",
     "category": "playground_indoor",
     "confidence": "high",
     "family_relevant": true,
@@ -8638,20 +8618,19 @@
   "155c7e1486": {
     "age_max": 12,
     "age_min": 6,
-    "blurb_en": "A Friday evening art workshop for families with children aged 6-12, including food and socialising.",
+    "blurb_en": "Family art workshop evening with drinks for parents and snacks.",
     "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "crafts",
-      "food"
+      "crafts"
     ],
     "hash": "46c956d4d49e",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Workshop conducted in Dutch and French",
+    "language_note": "Available in Dutch and French",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -9151,14 +9130,15 @@
     "primary_language": "nl"
   },
   "16fb800574": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Festive parade of illuminated tractors with Christmas music.",
+    "blurb_en": "Parade of illuminated tractors with Christmas music and festive market.",
     "category": "parade_seasonal",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
       "parade",
+      "music",
       "christmas_market"
     ],
     "hash": "c5a6004dbbc5",
@@ -10193,7 +10173,7 @@
   "1a1f988953": {
     "age_max": 12,
     "age_min": 0,
-    "blurb_en": "Mobile radio studio makes local radio shows with community members at different locations.",
+    "blurb_en": "Monthly mobile radio studio workshop in neighbourhood streets for community members",
     "category": "other",
     "confidence": "medium",
     "family_relevant": true,
@@ -10202,10 +10182,10 @@
     ],
     "hash": "8c6af12696dd",
     "indoor_outdoor": "outdoor",
-    "is_recurring_class": true,
-    "is_special_event": false,
+    "is_recurring_class": false,
+    "is_special_event": true,
     "language_free": false,
-    "language_note": "Mobile radio activity in Dutch and French speaking areas",
+    "language_note": "Mobile radio activity in Dutch and French neighbourhoods",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -10507,13 +10487,12 @@
   "1adf38e580": {
     "age_max": 10,
     "age_min": 2,
-    "blurb_en": "Santa's house visit at town hall with photo opportunity and Christmas carriage.",
-    "category": "parade_seasonal",
+    "blurb_en": "Holiday attraction featuring Santa at a decorated town hall with photo opportunities and festive carriage rides.",
+    "category": "other",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "costumes",
-      "parade"
+      "magic"
     ],
     "hash": "b2dc4ba3242f",
     "indoor_outdoor": "both",
@@ -10663,9 +10642,9 @@
     "primary_language": "nl"
   },
   "1b6618adf0": {
-    "age_max": 6,
-    "age_min": 1,
-    "blurb_en": "Parent-child yoga session focusing on relaxation, mindfulness and quality time together",
+    "age_max": 12,
+    "age_min": 2,
+    "blurb_en": "Relaxed yoga session for parents and children to practice mindfulness and quality time together.",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -10675,7 +10654,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Yoga instruction in Dutch",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 15,
     "price_min_eur": 15,
@@ -12304,7 +12283,7 @@
   "20105c80e8": {
     "age_max": 99,
     "age_min": 3,
-    "blurb_en": "Christmas running and walking event with kids' race and family participation.",
+    "blurb_en": "Christmas running event with kids run, walking race and running race for all ages.",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -12313,7 +12292,7 @@
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 22,
@@ -12367,7 +12346,7 @@
   "201ab9ddba": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Nature documentary and discussion on the importance of nature in urban communities.",
+    "blurb_en": "Nature documentary about interconnected life systems followed by lecture on urban ecology.",
     "category": "film",
     "confidence": "high",
     "family_relevant": true,
@@ -12409,7 +12388,7 @@
   "2039b5e415": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Open doors and exhibition at Latente LAB art space.",
+    "blurb_en": "Open-house exhibition at Latente LAB.",
     "category": "museum_exhibition",
     "confidence": "low",
     "family_relevant": true,
@@ -12424,7 +12403,7 @@
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
-    "primary_language": "multi"
+    "primary_language": "fr"
   },
   "204cdcf438": {
     "age_max": 5,
@@ -12515,7 +12494,7 @@
   "2057dedc38": {
     "age_max": 15,
     "age_min": 3,
-    "blurb_en": "Storytelling and creative activity about the Holy Family as part of church service",
+    "blurb_en": "Biblical storytelling and creative activity about the Holy Family at a church for children and teens.",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -12527,7 +12506,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Storytelling and creative activity in Dutch",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -12675,10 +12654,10 @@
   },
   "20a9bb43a4": {
     "age_max": 99,
-    "age_min": 14,
-    "blurb_en": "Solo performance with live music exploring vulnerability and tension in father-son relationships.",
+    "age_min": 12,
+    "blurb_en": "Solo performance exploring vulnerable father-son relationship inspired by Kafka's letter",
     "category": "theatre_puppetry",
-    "confidence": "low",
+    "confidence": "medium",
     "family_relevant": false,
     "feature_tags": [],
     "hash": "106b30155e91",
@@ -12687,7 +12666,7 @@
     "is_special_event": true,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 22,
     "price_min_eur": 22,
     "price_type": "paid",
@@ -12781,7 +12760,7 @@
   "210573a3f0": {
     "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Family craft workshop to make personalized Christmas cards at the Christmas market",
+    "blurb_en": "Family craft workshop to make personalized Christmas cards at the historic town hall Christmas market.",
     "category": "other",
     "confidence": "high",
     "family_relevant": true,
@@ -12794,7 +12773,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Craft instructions in Dutch",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -12895,8 +12874,8 @@
   "212193b633": {
     "age_max": 3,
     "age_min": 1,
-    "blurb_en": "A parent-child musical awakening workshop for toddlers aged 18-36 months.",
-    "category": "museum_workshop",
+    "blurb_en": "Parent-child music class for toddlers ages 18-36 months.",
+    "category": "other",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -12917,7 +12896,7 @@
   "212b37c4ab": {
     "age_max": 8,
     "age_min": 3,
-    "blurb_en": "Half-hour story reading with crafts for young children in library.",
+    "blurb_en": "Story time at library for children 3-8 with crafts activity after",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -12929,7 +12908,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -13316,23 +13295,23 @@
     "primary_language": "nl"
   },
   "2235e7ac61": {
-    "age_max": 99,
+    "age_max": 15,
     "age_min": 6,
-    "blurb_en": "Weekly ping pong games for kids and families with free materials and supervision.",
+    "blurb_en": "Drop-in table tennis games with volunteer support for children and adults",
     "category": "sports_active",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "774894c2aa30",
     "indoor_outdoor": "indoor",
     "is_recurring_class": true,
     "is_special_event": false,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
-    "price_type": "free",
+    "price_type": "unknown",
     "primary_language": "nl"
   },
   "224e0f5040": {
@@ -13386,9 +13365,9 @@
   "226ee8d1a9": {
     "age_max": 99,
     "age_min": 5,
-    "blurb_en": "Paint and personalize pottery pieces in a creative workshop with all materials included.",
+    "blurb_en": "Paint and personalize ceramic pieces in a creative pottery decorating workshop",
     "category": "museum_workshop",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
       "crafts"
@@ -13400,7 +13379,7 @@
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 25,
+    "price_max_eur": null,
     "price_min_eur": 25,
     "price_type": "paid",
     "primary_language": "nl"
@@ -13925,14 +13904,14 @@
   "23e37d7985": {
     "age_max": 3,
     "age_min": 0,
-    "blurb_en": "Drop-in play group for toddlers and babies with parents or caregivers.",
+    "blurb_en": "Indoor toddler play group for children 0-3 and their caregivers",
     "category": "playground_indoor",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "f27fd14732c6",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": false,
+    "is_recurring_class": true,
     "is_special_event": false,
     "language_free": true,
     "language_note": null,
@@ -14313,25 +14292,26 @@
     "primary_language": "nl"
   },
   "2518436e50": {
-    "age_max": 18,
+    "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Shopping weekend with street music, theatre, and animation for all ages.",
+    "blurb_en": "Shopping weekend in Halle with live jazz, street theatre and animation.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
       "music",
-      "parade"
+      "parade",
+      "christmas_market"
     ],
     "hash": "6fcc970119af",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -14777,7 +14757,7 @@
   "264ed19859": {
     "age_max": 18,
     "age_min": 6,
-    "blurb_en": "Paint comfort stones in a library workshop, suitable for ages 6+, ideal for grandparents and children.",
+    "blurb_en": "Paint comfort stones at this library workshop suitable for ages 6+.",
     "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
@@ -14980,10 +14960,10 @@
     "primary_language": "nl"
   },
   "269701508d": {
-    "age_max": 1,
+    "age_max": 2,
     "age_min": 0,
-    "blurb_en": "Support group for new mothers and babies exploring emotional development and parenting themes.",
-    "category": "other",
+    "blurb_en": "Support group and workshops for new mothers and babies exploring emotional development and parenting themes.",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
@@ -15636,19 +15616,20 @@
   "2816c507bb": {
     "age_max": 12,
     "age_min": 6,
-    "blurb_en": "Family theatrical play about childhood and relationships told through wit and nostalgia",
+    "blurb_en": "Family play about childhood and family relationships inspired by Russian stories.",
     "category": "theatre_puppetry",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
-      "stories"
+      "stories",
+      "costumes"
     ],
     "hash": "6e6d3fffaf6b",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "English-language family theatrical play",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 25,
     "price_min_eur": 25,
@@ -16508,11 +16489,11 @@
     "primary_language": "nl"
   },
   "2a3bcae1c0": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Birthday celebration gathering with coffee and cake for Kalmthout residents",
-    "category": "market_food",
-    "confidence": "medium",
+    "blurb_en": "Coffee and cake afternoon for local residents celebrating autumn birthdays.",
+    "category": "other",
+    "confidence": "high",
     "family_relevant": false,
     "feature_tags": [
       "food"
@@ -16599,15 +16580,15 @@
   "2ab6ba2dd3": {
     "age_max": 99,
     "age_min": 3,
-    "blurb_en": "A casual board game evening where people bring favourite games to play and socialise.",
+    "blurb_en": "Board game evening at a community center.",
     "category": "other",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "d26e74e4cdf3",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
-    "is_special_event": true,
+    "is_special_event": false,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
@@ -16776,7 +16757,7 @@
   "2b067c3382": {
     "age_max": 6,
     "age_min": 3,
-    "blurb_en": "Volunteer storytellers perform engaging tales from around the world for young children at the library.",
+    "blurb_en": "Library storytelling hour with volunteer readers sharing tales from around the world",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -16788,10 +16769,10 @@
     "is_recurring_class": false,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -17078,8 +17059,8 @@
   },
   "2b83257f22": {
     "age_max": 99,
-    "age_min": 14,
-    "blurb_en": "Solo monologue exploring fatherhood, personal growth, and breaking cycles of generational trauma.",
+    "age_min": 12,
+    "blurb_en": "Solo monologue about fatherhood and breaking cycles of generational trauma",
     "category": "theatre_puppetry",
     "confidence": "medium",
     "family_relevant": false,
@@ -17187,15 +17168,13 @@
     "primary_language": "nl"
   },
   "2baa3b0642": {
-    "age_max": 3,
+    "age_max": 2,
     "age_min": 0,
-    "blurb_en": "Drop-in toddler play session with sensory activities and massage.",
+    "blurb_en": "Free toddler play group with sensory activities and optional baby massage",
     "category": "playground_indoor",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [
-      "food"
-    ],
+    "feature_tags": [],
     "hash": "9982b841b710",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
@@ -17370,7 +17349,7 @@
   "2beba38ca9": {
     "age_max": 6,
     "age_min": 2,
-    "blurb_en": "Indoor play event for toddlers with bouncy castles, climbing structures and activities",
+    "blurb_en": "Indoor toddler play area with bouncy castles, climbing courses, ride-on toys, and play equipment.",
     "category": "playground_indoor",
     "confidence": "high",
     "family_relevant": true,
@@ -17439,16 +17418,16 @@
   "2c0ea770b7": {
     "age_max": 12,
     "age_min": 2,
-    "blurb_en": "Lending library for children's bicycles with annual membership.",
-    "category": "other",
-    "confidence": "medium",
+    "blurb_en": "Annual membership bike rental library lending secondhand bikes to children up to 12",
+    "category": "sports_active",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "0c8fc53f026b",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": false,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 30,
@@ -17547,23 +17526,24 @@
   "2c6f0c86fb": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Roman winter festival with torch procession, campfire, food stalls, and children's activities.",
+    "blurb_en": "Roman-themed winter festival with torch parade, campfire, food stalls and children's activities.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "parade",
-      "food"
+      "food",
+      "music",
+      "costumes"
     ],
     "hash": "e3bcba6a6a49",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -17613,10 +17593,10 @@
   "2c92d38817": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Theatre: contemporary interpretation of Strindberg's existential drama about a father losing control.",
+    "blurb_en": "Contemporary theatre reinterpreting Strindberg's drama about paternal identity and control",
     "category": "theatre_puppetry",
     "confidence": "medium",
-    "family_relevant": true,
+    "family_relevant": false,
     "feature_tags": [],
     "hash": "9b35317ec642",
     "indoor_outdoor": "indoor",
@@ -18097,10 +18077,10 @@
   },
   "2dc97fa960": {
     "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Creative workshop for adult-child pairs featuring artistic projects and refreshments.",
-    "category": "other",
-    "confidence": "high",
+    "age_min": 3,
+    "blurb_en": "Parent-child creative workshop with crafts and art activities.",
+    "category": "museum_workshop",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
       "crafts"
@@ -18569,10 +18549,10 @@
   "2ee6d477a0": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Contemporary dance performance by Florian Boutin exploring architecture, home, and belonging.",
-    "category": "other",
+    "blurb_en": "Contemporary dance performance exploring themes of home and architecture through movement.",
+    "category": "theatre_puppetry",
     "confidence": "low",
-    "family_relevant": false,
+    "family_relevant": true,
     "feature_tags": [
       "dance"
     ],
@@ -18586,7 +18566,7 @@
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
-    "primary_language": "nl"
+    "primary_language": "multi"
   },
   "2ef36ea0d1": {
     "age_max": 99,
@@ -18659,20 +18639,20 @@
   "2f00bd394a": {
     "age_max": 2,
     "age_min": 0,
-    "blurb_en": "Workshop teaching parents gentle massage techniques for babies to promote relaxation and bonding.",
-    "category": "library_workshop",
+    "blurb_en": "Workshop teaching parents to massage their babies using expert guidance",
+    "category": "other",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "0146e1ffbe26",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
-    "is_special_event": true,
+    "is_special_event": false,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -18722,17 +18702,17 @@
   },
   "2f1f4291e9": {
     "age_max": 18,
-    "age_min": 0,
-    "blurb_en": "Circular walking routes through Diepenbeek with Sinterklaas theme",
+    "age_min": 8,
+    "blurb_en": "Walking loops of varying distances through wetland nature reserves near Diepenbeek.",
     "category": "guided_tour",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "ba869e14792c",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 3,
@@ -18855,21 +18835,20 @@
   "2fbb44483f": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas market with food, drinks, and sing-along supporting local charities.",
-    "category": "market_food",
+    "blurb_en": "Christmas market with food, drinks, sing-along, and socializing at Molenhof venue.",
+    "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "food",
       "christmas_market",
-      "music"
+      "food"
     ],
     "hash": "c9feed316c7f",
     "indoor_outdoor": "both",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Sing-along component requires Dutch.",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -19164,14 +19143,15 @@
     "primary_language": "nl"
   },
   "304be9408e": {
-    "age_max": 99,
+    "age_max": 12,
     "age_min": 3,
-    "blurb_en": "Christmas craft workshop for grandparents and children to create festive decorations together.",
+    "blurb_en": "Christmas-themed craft workshop for grandparents and children.",
     "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "crafts"
+      "crafts",
+      "christmas_market"
     ],
     "hash": "07dd8240ea8f",
     "indoor_outdoor": "indoor",
@@ -19685,7 +19665,7 @@
   "3135e18920": {
     "age_max": 6,
     "age_min": 3,
-    "blurb_en": "Volunteer storytellers perform engaging tales from around the world for young children at the library.",
+    "blurb_en": "Library storytelling hour with volunteer readers sharing tales from around the world",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -19697,10 +19677,10 @@
     "is_recurring_class": false,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -19788,9 +19768,9 @@
     "primary_language": "multi"
   },
   "315848fd1a": {
-    "age_max": 15,
+    "age_max": 18,
     "age_min": 6,
-    "blurb_en": "Animated family film about elfkins discovering friendship and wonder.",
+    "blurb_en": "Animated family film about friendship between two groups of Elfkins discovering each other.",
     "category": "film",
     "confidence": "high",
     "family_relevant": true,
@@ -20139,7 +20119,7 @@
   "31dded678c": {
     "age_max": 13,
     "age_min": 3,
-    "blurb_en": "Weekly swimming lessons for children ages 3-13 at the municipal pool.",
+    "blurb_en": "Weekly swimming lessons for children at the municipal pool.",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -20699,10 +20679,10 @@
   },
   "332653de5b": {
     "age_max": 99,
-    "age_min": 14,
-    "blurb_en": "Monologue exploring masculinity, parenting a son, and challenging patriarchal structures.",
+    "age_min": 12,
+    "blurb_en": "Theatrical exploration of masculinity and fatherhood through a woman's perspective",
     "category": "theatre_puppetry",
-    "confidence": "low",
+    "confidence": "medium",
     "family_relevant": false,
     "feature_tags": [],
     "hash": "914e15b56c95",
@@ -20711,7 +20691,7 @@
     "is_special_event": true,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
@@ -20875,19 +20855,21 @@
   },
   "33b5392038": {
     "age_max": 99,
-    "age_min": 16,
-    "blurb_en": "Guided day trip including university library tour, tower climb, and medical history museum.",
+    "age_min": 10,
+    "blurb_en": "Guided day trip through Leuven including university library tower and medical history museum.",
     "category": "guided_tour",
-    "confidence": "low",
-    "family_relevant": false,
-    "feature_tags": [],
+    "confidence": "medium",
+    "family_relevant": true,
+    "feature_tags": [
+      "stories"
+    ],
     "hash": "7a873c5f018f",
     "indoor_outdoor": "both",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
@@ -21245,9 +21227,9 @@
     "primary_language": "fr"
   },
   "34d8fa8582": {
-    "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Reading group where a facilitator reads short stories and poetry",
+    "age_max": 18,
+    "age_min": 5,
+    "blurb_en": "Story reading circle featuring short stories and poetry with group discussion.",
     "category": "storytelling",
     "confidence": "medium",
     "family_relevant": true,
@@ -21259,10 +21241,10 @@
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Stories and poetry read in Dutch",
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -21586,9 +21568,9 @@
   "356b232b78": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Community kitchen with vegetarian meals every Tuesday on a pay-what-you-can basis.",
+    "blurb_en": "Weekly community vegetarian kitchen with solidarity pricing for all ages",
     "category": "market_food",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": false,
     "feature_tags": [
       "food"
@@ -21628,7 +21610,7 @@
   "356f386d52": {
     "age_max": 8,
     "age_min": 6,
-    "blurb_en": "Evening storytelling session for 6 to 8 year olds during Christmas vacation.",
+    "blurb_en": "Evening story hour for children aged 6-8 with winter tales and treats.",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -21829,8 +21811,8 @@
   "364308777b": {
     "age_max": 5,
     "age_min": 3,
-    "blurb_en": "Weekly storytelling session for young children with craft activity afterwards",
-    "category": "storytelling",
+    "blurb_en": "Story hour at the library with volunteer readers followed by a craft activity for young children.",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -21841,7 +21823,7 @@
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": "Storytelling in Dutch, craft activity follows",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -22374,22 +22356,22 @@
     "primary_language": "nl"
   },
   "37fb7d1eef": {
-    "age_max": 8,
+    "age_max": 10,
     "age_min": 2,
-    "blurb_en": "Interactive theater and circus performance with puppets, music and acrobatics",
+    "blurb_en": "Theater and circus performance about climate change using light, music, acrobatics, puppet theater.",
     "category": "theatre_puppetry",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
       "puppet_show",
-      "music"
+      "magic"
     ],
     "hash": "625e9ecb5043",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Theater performance in Dutch with visual and musical focus",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 14,
     "price_min_eur": 10,
@@ -22599,26 +22581,26 @@
     "primary_language": "fr"
   },
   "389915ad51": {
-    "age_max": 12,
-    "age_min": 4,
-    "blurb_en": "DJ-led interactive ice skating with music, dances, and games for families.",
-    "category": "sports_active",
+    "age_max": 18,
+    "age_min": 0,
+    "blurb_en": "Interactive DJ session with dancing and skating for all ages.",
+    "category": "festival",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
-      "music",
-      "dance"
+      "dance",
+      "music"
     ],
     "hash": "ab909db44f79",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 4.5,
-    "price_min_eur": 4.5,
-    "price_type": "paid",
+    "price_max_eur": null,
+    "price_min_eur": null,
+    "price_type": "unknown",
     "primary_language": "nl"
   },
   "389cbedf47": {
@@ -22779,7 +22761,7 @@
   "38ff9183ca": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas tractor parade with decorated tractors, food and festive music.",
+    "blurb_en": "Christmas tractor parade with lights, music, and food available at the event.",
     "category": "parade_seasonal",
     "confidence": "high",
     "family_relevant": true,
@@ -23318,9 +23300,9 @@
   "3b02f75571": {
     "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Weekly family activities including games and neighborhood outings for parents and children.",
+    "blurb_en": "Weekly family activities including games and local outings for all ages.",
     "category": "other",
-    "confidence": "low",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "9c0f430eaf66",
@@ -23329,7 +23311,7 @@
     "is_special_event": false,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
     "price_type": "free",
@@ -23957,8 +23939,8 @@
   "3cd372fdf6": {
     "age_max": 12,
     "age_min": 3,
-    "blurb_en": "A parent-child cooking workshop where kids learn basic kitchen skills and try new ingredients.",
-    "category": "museum_workshop",
+    "blurb_en": "Cooking workshop where children and adults prepare dishes together.",
+    "category": "other",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -23968,7 +23950,7 @@
     "hash": "9653a69e5299",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
-    "is_special_event": true,
+    "is_special_event": false,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
@@ -24417,25 +24399,25 @@
   "3e4b7a8b82": {
     "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Annual Christmas market with food, drinks, crafts, and activities for all ages.",
+    "blurb_en": "Christmas market with handmade goods, festive food, music, and activities for all ages.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market",
       "food",
-      "music"
+      "music",
+      "christmas_market"
     ],
     "hash": "9d16fa9a9d97",
-    "indoor_outdoor": "outdoor",
+    "indoor_outdoor": "both",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
-    "price_type": "free",
+    "price_type": "unknown",
     "primary_language": "nl"
   },
   "3e55e48680": {
@@ -24577,16 +24559,16 @@
   "3ecd5063b4": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas market at care facility with local traders selling gifts and crafts.",
-    "category": "market_food",
+    "blurb_en": "Christmas market at care home with local vendors and holiday shopping, 10am-5pm.",
+    "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "food",
-      "christmas_market"
+      "christmas_market",
+      "food"
     ],
     "hash": "d565a198e288",
-    "indoor_outdoor": "both",
+    "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": true,
@@ -24651,8 +24633,8 @@
   "3ef3e49537": {
     "age_max": 12,
     "age_min": 6,
-    "blurb_en": "Free weekly art studio exploring diverse techniques and materials with art and technology",
-    "category": "other",
+    "blurb_en": "Weekly art workshop using various materials and techniques.",
+    "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -24665,8 +24647,8 @@
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -24802,9 +24784,9 @@
     "primary_language": "nl"
   },
   "3f32cf045c": {
-    "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Baroque concert featuring Monteverdi's Vespers with ensemble accompaniment.",
+    "age_max": 18,
+    "age_min": 8,
+    "blurb_en": "Classical Christmas concert featuring Monteverdi Vespers with baroque ensemble.",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": false,
@@ -24815,7 +24797,7 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 18,
@@ -25005,23 +24987,24 @@
   "3fcede7a6f": {
     "age_max": 12,
     "age_min": 3,
-    "blurb_en": "Interactive story opera performance of Cinderella with music, singing and audience participation",
+    "blurb_en": "Interactive story opera about Cinderella with singing and play.",
     "category": "theatre_puppetry",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
+      "stories",
       "music",
-      "stories"
+      "costumes"
     ],
     "hash": "4c3916c4a7a8",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Interactive story opera with music, singing and multilingual narration",
+    "language_note": "Conducted in Dutch, English, and French",
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "multi"
   },
@@ -25116,9 +25099,9 @@
   },
   "3ffa9051b7": {
     "age_max": 12,
-    "age_min": 6,
-    "blurb_en": "Creative Dutch language support workshops using stories, movement and playful activities",
-    "category": "other",
+    "age_min": 7,
+    "blurb_en": "Creative Dutch language workshop using stories and games to build confidence.",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -25129,7 +25112,7 @@
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Dutch language learning workshop",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 30,
     "price_min_eur": 30,
@@ -27818,9 +27801,9 @@
     "primary_language": "multi"
   },
   "467cfc6482": {
-    "age_max": 12,
+    "age_max": 15,
     "age_min": 3,
-    "blurb_en": "Parent-child craft workshop using Japanese Kinusaiga technique to create winter artwork",
+    "blurb_en": "Parent-child creative workshop introducing Japanese Kinusaiga fabric art technique to create winter scenes.",
     "category": "other",
     "confidence": "high",
     "family_relevant": true,
@@ -27832,7 +27815,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Japanese Kinusaiga technique instruction in Dutch",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 45,
     "price_min_eur": 45,
@@ -27908,18 +27891,18 @@
     "primary_language": "nl"
   },
   "46cc07471b": {
-    "age_max": 15,
-    "age_min": 3,
-    "blurb_en": "Year-end celebration light party at a sports club venue.",
+    "age_max": 99,
+    "age_min": 0,
+    "blurb_en": "Year-end light celebration gathering at Sportswitch premises.",
     "category": "festival",
     "confidence": "low",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "a680d383b498",
-    "indoor_outdoor": "indoor",
+    "indoor_outdoor": "both",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001+verify",
     "price_max_eur": null,
@@ -28124,9 +28107,9 @@
     "primary_language": "nl"
   },
   "471ccd8919": {
-    "age_max": 15,
-    "age_min": 4,
-    "blurb_en": "Family puzzle championship where teams race to complete 500-piece puzzles.",
+    "age_max": 18,
+    "age_min": 5,
+    "blurb_en": "Family puzzle competition with teams racing to complete a 500-piece puzzle",
     "category": "other",
     "confidence": "medium",
     "family_relevant": true,
@@ -28135,7 +28118,7 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 5,
@@ -28427,22 +28410,23 @@
   "479ee0dbea": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Annual Christmas market with local traders and community associations.",
+    "blurb_en": "Annual Christmas market with local vendors and community organizations.",
     "category": "market_food",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
+      "food",
       "christmas_market"
     ],
     "hash": "e13aeeed1d6e",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -28535,15 +28519,13 @@
     "primary_language": "nl"
   },
   "47d447f84b": {
-    "age_max": 99,
+    "age_max": 12,
     "age_min": 3,
-    "blurb_en": "A children's film about two friends going on a ski holiday, celebrating the value of friendship.",
+    "blurb_en": "Children's film about friendship during a ski holiday.",
     "category": "film",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [
-      "stories"
-    ],
+    "feature_tags": [],
     "hash": "8461860610c9",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
@@ -29089,13 +29071,11 @@
   "492da9953f": {
     "age_max": 15,
     "age_min": 0,
-    "blurb_en": "Event titled 'Le trésor de barracuda' (The Barracuda's Treasure), details not specified.",
+    "blurb_en": "Pirate-themed event at a cultural center's Maison de la création.",
     "category": "theatre_puppetry",
     "confidence": "low",
     "family_relevant": true,
-    "feature_tags": [
-      "treasure_hunt"
-    ],
+    "feature_tags": [],
     "hash": "271ed8ee68f8",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
@@ -29106,7 +29086,7 @@
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
-    "primary_language": "fr"
+    "primary_language": "multi"
   },
   "4947c8cde6": {
     "age_max": 16,
@@ -29415,12 +29395,12 @@
     "primary_language": "nl"
   },
   "49feb01751": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 12,
-    "blurb_en": "Local history gathering for sharing and scanning family photographs",
+    "blurb_en": "Community gathering for sharing and digitizing historical photos and heritage items.",
     "category": "other",
     "confidence": "medium",
-    "family_relevant": false,
+    "family_relevant": true,
     "feature_tags": [],
     "hash": "95590de13a57",
     "indoor_outdoor": "indoor",
@@ -29856,14 +29836,15 @@
     "primary_language": "nl"
   },
   "4b1ac2ab40": {
-    "age_max": 18,
+    "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Theatrical music performance featuring ancient Persian poetry and the mythical Phoenix with visual art.",
+    "blurb_en": "Musical theatre exploring Iranian mystical poetry and the legend of the Phoenix.",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "music"
+      "music",
+      "stories"
     ],
     "hash": "2f6980a71877",
     "indoor_outdoor": "indoor",
@@ -29878,10 +29859,10 @@
     "primary_language": "nl"
   },
   "4b23f82eb2": {
-    "age_max": 10,
-    "age_min": 3,
-    "blurb_en": "Community craft afternoon where families create items together around a theme.",
-    "category": "museum_workshop",
+    "age_max": 18,
+    "age_min": 0,
+    "blurb_en": "Free-form craft afternoon at a community center for families.",
+    "category": "library_workshop",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
@@ -30456,10 +30437,10 @@
     "primary_language": "nl"
   },
   "4ca9698e5c": {
-    "age_max": 14,
-    "age_min": 5,
-    "blurb_en": "Saturday morning activity combining healthy cooking, eating, and crafts.",
-    "category": "other",
+    "age_max": 12,
+    "age_min": 4,
+    "blurb_en": "Free family cooking workshop making healthy party snacks on Saturday morning",
+    "category": "library_workshop",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
@@ -30471,7 +30452,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Instructions in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -30790,7 +30771,7 @@
   "4d3c0756b9": {
     "age_max": 12,
     "age_min": 3,
-    "blurb_en": "Story time for children featuring warm, cosy tales by a campfire.",
+    "blurb_en": "Free weekly storytelling event with a cosy campfire atmosphere, in Dutch, English, and French.",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -31490,22 +31471,22 @@
   "4f429e7618": {
     "age_max": 3,
     "age_min": 0,
-    "blurb_en": "Warm meeting for new and expectant mothers to share experiences and support.",
+    "blurb_en": "Support group for mothers with young children to share experiences.",
     "category": "other",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "6ae92f5014ac",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": true,
+    "is_recurring_class": false,
     "is_special_event": false,
     "language_free": false,
-    "language_note": "Sessions conducted in French",
+    "language_note": "Multilingual group meetings (Dutch, French, English)",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
-    "primary_language": "fr"
+    "primary_language": "multi"
   },
   "4f5ea2ff09": {
     "age_max": 18,
@@ -31598,9 +31579,9 @@
     "primary_language": "nl"
   },
   "4f93483fd3": {
-    "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "A storyteller shares cozy winter tales for children and adults alike at the library.",
+    "age_max": 12,
+    "age_min": 4,
+    "blurb_en": "Winter storytelling session with a professional storyteller at the library.",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -31612,7 +31593,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001+verify",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -32306,10 +32287,10 @@
   },
   "516912a103": {
     "age_max": 99,
-    "age_min": 14,
-    "blurb_en": "Panel discussion exploring how masculinity shapes men's relationships and how connection combats isolation.",
+    "age_min": 12,
+    "blurb_en": "Public talk about masculinity exploring how male identity affects relationships and isolation",
     "category": "other",
-    "confidence": "low",
+    "confidence": "medium",
     "family_relevant": false,
     "feature_tags": [],
     "hash": "bfa0d84a595a",
@@ -32318,7 +32299,7 @@
     "is_special_event": true,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
@@ -32781,7 +32762,7 @@
   "5294e4e524": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Monthly board game and chess evening with volunteer instructors welcoming all ages.",
+    "blurb_en": "Monthly board game evening for community members of all ages to play games and socialize.",
     "category": "other",
     "confidence": "medium",
     "family_relevant": true,
@@ -32791,12 +32772,12 @@
     "is_recurring_class": false,
     "is_special_event": false,
     "language_free": false,
-    "language_note": "Board game instructions provided by volunteers; chess also available",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
-    "primary_language": "multi"
+    "primary_language": "nl"
   },
   "5298ae608c": {
     "age_max": 12,
@@ -33509,17 +33490,19 @@
   "5448f085cd": {
     "age_max": 99,
     "age_min": 4,
-    "blurb_en": "Guided nature walk exploring how animals survive winter in the Blakers nature reserve",
+    "blurb_en": "Guided nature walk exploring how animals survive winter in a local nature reserve.",
     "category": "guided_tour",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [],
+    "feature_tags": [
+      "animals"
+    ],
     "hash": "bd8e7a80ba46",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Guided nature walk with explanation in Dutch",
+    "language_note": "guided walk with Dutch explanations",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 3,
     "price_min_eur": 0,
@@ -33639,28 +33622,6 @@
     "price_min_eur": 0,
     "price_type": "free",
     "primary_language": "nl"
-  },
-  "5492697505": {
-    "age_max": 6,
-    "age_min": 0,
-    "blurb_en": "Parent-child community space with workshops, café, and play areas.",
-    "category": "playground_indoor",
-    "confidence": "medium",
-    "family_relevant": true,
-    "feature_tags": [
-      "crafts"
-    ],
-    "hash": "bb80c02d07ea",
-    "indoor_outdoor": "indoor",
-    "is_recurring_class": false,
-    "is_special_event": false,
-    "language_free": true,
-    "language_note": "Workshops conducted in Dutch, French, or English depending on session.",
-    "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": null,
-    "price_min_eur": null,
-    "price_type": "unknown",
-    "primary_language": "multi"
   },
   "549b79926f": {
     "age_max": 15,
@@ -34105,20 +34066,20 @@
   "55b8b5acb8": {
     "age_max": 99,
     "age_min": 15,
-    "blurb_en": "Monthly anonymous support and information meeting for LGBTI+ youth and teens.",
+    "blurb_en": "Monthly support meeting for LGBTI+ youth with counseling and information.",
     "category": "other",
     "confidence": "high",
     "family_relevant": false,
     "feature_tags": [],
     "hash": "2c6da9864edc",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": true,
+    "is_recurring_class": false,
     "is_special_event": false,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -34283,9 +34244,9 @@
   "5660eddc57": {
     "age_max": 6,
     "age_min": 0,
-    "blurb_en": "Play space and creative workshops for young children and families at community centers.",
-    "category": "playground_indoor",
-    "confidence": "high",
+    "blurb_en": "Parent-child creative play and craft workshops for infants and toddlers",
+    "category": "museum_workshop",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
       "crafts"
@@ -34295,7 +34256,7 @@
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": "Sessions offered in Dutch and French",
+    "language_note": "Workshops in Dutch and French",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -34554,12 +34515,12 @@
     "primary_language": "nl"
   },
   "56f6de0ec1": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 12,
-    "blurb_en": "Piano recital by youngest Queen Elisabeth competition winner performing Bach, Ravel and Beethoven.",
+    "blurb_en": "Piano recital by award-winning Dutch pianist performing Bach, Ravel, Beethoven.",
     "category": "music_concert",
     "confidence": "high",
-    "family_relevant": true,
+    "family_relevant": false,
     "feature_tags": [
       "music"
     ],
@@ -34567,7 +34528,7 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 25,
@@ -34864,20 +34825,23 @@
     "primary_language": "nl"
   },
   "57bf89f8c3": {
-    "age_max": 99,
-    "age_min": 10,
-    "blurb_en": "Interactive 5.3-km walking tour using geocaching to discover locations and learn about autism perspectives.",
+    "age_max": 15,
+    "age_min": 12,
+    "blurb_en": "Interactive geocaching walk exploring autism through GPS-guided locations and educational challenges.",
     "category": "guided_tour",
-    "confidence": "low",
+    "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [],
+    "feature_tags": [
+      "treasure_hunt",
+      "stories"
+    ],
     "hash": "2299ec4e94f3",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 9.99,
     "price_min_eur": 6.99,
     "price_type": "paid",
@@ -36421,8 +36385,8 @@
   },
   "5be8fd48a7": {
     "age_max": 99,
-    "age_min": 14,
-    "blurb_en": "Stand-up comedy show featuring observations on aging, fatherhood, and clinging to youth.",
+    "age_min": 16,
+    "blurb_en": "Stand-up comedy about fatherhood, aging and nostalgia",
     "category": "theatre_puppetry",
     "confidence": "medium",
     "family_relevant": false,
@@ -36528,9 +36492,9 @@
   "5c616b9804": {
     "age_max": 99,
     "age_min": 9,
-    "blurb_en": "Beginner painting workshop teaching seascape techniques with acrylic on canvas.",
+    "blurb_en": "Beginner painting workshop learning to paint seascapes with acrylics, including all materials.",
     "category": "museum_workshop",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
       "crafts"
@@ -36538,7 +36502,7 @@
     "hash": "b9931a913830",
     "indoor_outdoor": "both",
     "is_recurring_class": false,
-    "is_special_event": true,
+    "is_special_event": false,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
@@ -37109,9 +37073,9 @@
     "primary_language": "nl"
   },
   "5dfc076fbf": {
-    "age_max": 18,
+    "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Beginner archery course teaching barebow and Olympic recurve techniques on Monday evenings.",
+    "blurb_en": "Beginners' archery course twice yearly teaching barebow and Olympic recurve techniques",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -37119,7 +37083,7 @@
       "archery"
     ],
     "hash": "f8aaf25e7c35",
-    "indoor_outdoor": "indoor",
+    "indoor_outdoor": "outdoor",
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
@@ -37285,21 +37249,21 @@
   "5e9d423327": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Magical winter light walk with Christmas market, live music, dance and special activities including meeting Santa.",
+    "blurb_en": "Winter festival walk with lights, music, dance, meeting Santa, and spectacular entertainment.",
     "category": "festival",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market",
       "music",
-      "dance"
+      "dance",
+      "magic"
     ],
     "hash": "99eea87de38e",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Animation and activities require language understanding.",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 5,
     "price_min_eur": 0,
@@ -37328,8 +37292,8 @@
   },
   "5eabc12ca1": {
     "age_max": 18,
-    "age_min": 12,
-    "blurb_en": "Prequel film following young Haymitch Abernathy at the 50th Hunger Games.",
+    "age_min": 13,
+    "blurb_en": "Prequel to The Hunger Games following the young Haymitch Abernathy at the 50th games",
     "category": "film",
     "confidence": "medium",
     "family_relevant": true,
@@ -37339,12 +37303,12 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "English-language film with likely Dutch subtitles or dubbing in Flanders cinemas",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
-    "primary_language": "nl"
+    "primary_language": "en"
   },
   "5eba85baa9": {
     "age_max": 99,
@@ -37368,12 +37332,14 @@
   },
   "5ec2db9dd4": {
     "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Guided winter walking tour of Leuven exploring chapels, pilgrimages, and local folklore traditions.",
+    "age_min": 8,
+    "blurb_en": "Evening guided walk exploring Leuven's chapels, pilgrimages, and local folklore and history.",
     "category": "guided_tour",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [],
+    "feature_tags": [
+      "stories"
+    ],
     "hash": "519246e6d2e7",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": true,
@@ -37480,8 +37446,8 @@
   "5f314a8301": {
     "age_max": 6,
     "age_min": 0,
-    "blurb_en": "Interactive music workshop for babies and toddlers with parents.",
-    "category": "other",
+    "blurb_en": "Creative music session for babies, toddlers and preschoolers with caregivers",
+    "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -37491,7 +37457,7 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 10,
@@ -39138,10 +39104,10 @@
     "primary_language": "nl"
   },
   "63a85e7537": {
-    "age_max": 99,
+    "age_max": 10,
     "age_min": 2,
-    "blurb_en": "Eight special Sundays across Brussels with games, sports and parent-child workshops.",
-    "category": "sports_active",
+    "blurb_en": "Play day with games, sports and parent-child workshops across Brussels locations",
+    "category": "festival",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [],
@@ -39288,6 +39254,29 @@
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
+    "primary_language": "nl"
+  },
+  "63e68540cc": {
+    "age_max": 8,
+    "age_min": 6,
+    "blurb_en": "Dance workshop exploring ballet, jazz, and street dance for young children.",
+    "category": "other",
+    "confidence": "high",
+    "family_relevant": true,
+    "feature_tags": [
+      "dance",
+      "music"
+    ],
+    "hash": "fc7118d4fb3b",
+    "indoor_outdoor": "indoor",
+    "is_recurring_class": true,
+    "is_special_event": false,
+    "language_free": false,
+    "language_note": "Instruction in Dutch",
+    "model": "claude-haiku-4-5-20251001",
+    "price_max_eur": 93,
+    "price_min_eur": 93,
+    "price_type": "paid",
     "primary_language": "nl"
   },
   "63f068cab6": {
@@ -40350,7 +40339,7 @@
   "665b551fc8": {
     "age_max": 12,
     "age_min": 6,
-    "blurb_en": "Workshop teaching kids to paint faces including unicorns and glitter tattoos",
+    "blurb_en": "Creative face painting workshop teaching children unicorn and glitter tattoo techniques.",
     "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
@@ -40373,9 +40362,9 @@
   "666c488ebc": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas market at a wine castle with decorations, lights and gift shopping.",
+    "blurb_en": "Christmas market at a wine castle with lights, decorations, and gift shopping.",
     "category": "market_food",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
       "christmas_market"
@@ -40384,7 +40373,7 @@
     "indoor_outdoor": "both",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001+verify",
     "price_max_eur": 0,
@@ -40458,7 +40447,7 @@
   "668b9db7b0": {
     "age_max": 5,
     "age_min": 3,
-    "blurb_en": "Music, singing, dancing, and instrument exploration for kindergarteners in small group sessions.",
+    "blurb_en": "Music classes for kindergarteners exploring instruments, singing and movement",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
@@ -40468,8 +40457,8 @@
     ],
     "hash": "ee81b551cc52",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": false,
-    "is_special_event": true,
+    "is_recurring_class": true,
+    "is_special_event": false,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
@@ -40503,9 +40492,9 @@
   "6690d353a7": {
     "age_max": 18,
     "age_min": 3,
-    "blurb_en": "Adventure golf attraction offering recreational play for families.",
+    "blurb_en": "Adventure golf course for families at DROHME Park.",
     "category": "sports_active",
-    "confidence": "low",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "f2119d632ab9",
@@ -40514,11 +40503,11 @@
     "is_special_event": false,
     "language_free": true,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 11.5,
     "price_min_eur": 11.5,
     "price_type": "paid",
-    "primary_language": "nl"
+    "primary_language": "en"
   },
   "669aeeb72a": {
     "age_max": 18,
@@ -40634,19 +40623,19 @@
   "66b6ea37ae": {
     "age_max": 3,
     "age_min": 0,
-    "blurb_en": "Music and movement activities for toddlers featuring songs, instruments and colorful props.",
+    "blurb_en": "Music and movement activity for babies featuring songs, props and interactive play",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
       "music",
-      "crafts"
+      "dance"
     ],
     "hash": "6f09bc7ca1a2",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": false,
+    "is_recurring_class": true,
     "is_special_event": false,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 20,
@@ -41703,7 +41692,7 @@
   "6979e72c95": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Village walk in Hoegaarden.",
+    "blurb_en": "Guided walk through the village of Hoegaarden.",
     "category": "guided_tour",
     "confidence": "low",
     "family_relevant": true,
@@ -42207,19 +42196,19 @@
   "6aa3e72d12": {
     "age_max": 11,
     "age_min": 6,
-    "blurb_en": "DJ-led ice skating and dancing event for charity with games and refreshments.",
-    "category": "sports_active",
+    "blurb_en": "Ice dancing with DJ on the skating rink for a good cause.",
+    "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "music",
-      "dance"
+      "dance",
+      "music"
     ],
     "hash": "6638ca22f675",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 4.5,
@@ -42835,7 +42824,7 @@
   "6c8684e980": {
     "age_max": 12,
     "age_min": 8,
-    "blurb_en": "Children's theatre about a princess navigating life between her separated parents' homes.",
+    "blurb_en": "Children's theatre about a princess navigating life between her parents' separate households.",
     "category": "theatre_puppetry",
     "confidence": "high",
     "family_relevant": true,
@@ -43119,7 +43108,7 @@
   "6d19e2258a": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Winter running event through Vilvoorde with Christmas market refreshments at the finish line.",
+    "blurb_en": "Running event through Vilvoorde with festive atmosphere and warm drinks at finish.",
     "category": "sports_active",
     "confidence": "medium",
     "family_relevant": true,
@@ -43355,7 +43344,7 @@
   "6d7f9ee6d2": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas parade of motorcycles and decorated cars with lights for charity.",
+    "blurb_en": "Christmas parade with illuminated motorcycles and cars, music, and festive lights.",
     "category": "parade_seasonal",
     "confidence": "high",
     "family_relevant": true,
@@ -43440,7 +43429,7 @@
   "6d9df48eb1": {
     "age_max": 9,
     "age_min": 5,
-    "blurb_en": "Water familiarization lessons preparing young children for swimming.",
+    "blurb_en": "Water familiarization and swimming preparation for young children learning to swim",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -44668,20 +44657,20 @@
   "71a397fcc0": {
     "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Annual Christmas market with food, crafts, and Santa parade in town.",
+    "blurb_en": "Christmas market with festive food and Santa's visit through the village.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market",
       "food",
+      "christmas_market",
       "parade"
     ],
     "hash": "ea1ea4148cee",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
@@ -44896,21 +44885,22 @@
   },
   "721282b9cc": {
     "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Theatrical walking tour with actors bringing 1815-1830 Leuven history to life through dialogue and characters.",
+    "age_min": 10,
+    "blurb_en": "Guided theatrical performance exploring Leuven's history through interactive encounters.",
     "category": "guided_tour",
-    "confidence": "medium",
-    "family_relevant": false,
+    "confidence": "low",
+    "family_relevant": true,
     "feature_tags": [
-      "stories"
+      "stories",
+      "costumes"
     ],
     "hash": "719f8b551845",
-    "indoor_outdoor": "both",
+    "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001",
+    "model": "claude-haiku-4-5-20251001+verify",
     "price_max_eur": 18,
     "price_min_eur": 18,
     "price_type": "paid",
@@ -45057,15 +45047,16 @@
     "primary_language": "nl"
   },
   "725f280cb6": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Christmas market with Santa arriving by horse-drawn carriage.",
-    "category": "festival",
+    "blurb_en": "Christmas market with Santa's festive arrival by horse carriage, lights, and food stalls.",
+    "category": "parade_seasonal",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market",
-      "parade"
+      "parade",
+      "costumes",
+      "christmas_market"
     ],
     "hash": "31892815febd",
     "indoor_outdoor": "outdoor",
@@ -45080,17 +45071,17 @@
     "primary_language": "nl"
   },
   "726bdce0ac": {
-    "age_max": 99,
+    "age_max": 12,
     "age_min": 3,
-    "blurb_en": "A New Year's festival with a magical wonderland theme, featuring storytelling, games and a costume contest.",
+    "blurb_en": "New Year party with fairy-tale activities, costume contest, and dancing.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "costumes",
       "stories",
-      "music",
-      "magic"
+      "magic",
+      "dance",
+      "costumes"
     ],
     "hash": "6dbf806d530f",
     "indoor_outdoor": "both",
@@ -45529,18 +45520,19 @@
   "73ba66075a": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Baroque music ensemble performing early 18th-century French court dances and suites with historical instruments.",
+    "blurb_en": "Baroque music concert featuring 18th-century French court music on period instruments",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "music"
+      "music",
+      "dance"
     ],
     "hash": "b4c96c93e78b",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 25,
@@ -45860,7 +45852,7 @@
   "744c0f5658": {
     "age_max": 6,
     "age_min": 2,
-    "blurb_en": "Illustrated author reading with storytelling and craft workshop for young children",
+    "blurb_en": "Picture book reading and craft workshop with the author-illustrator.",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -45881,19 +45873,19 @@
     "primary_language": "nl"
   },
   "745a98e49e": {
-    "age_max": 18,
-    "age_min": 0,
-    "blurb_en": "Dutch language learning games at the library for all ages",
+    "age_max": 99,
+    "age_min": 6,
+    "blurb_en": "Language games in the library helping non-native speakers practice Dutch in a social setting.",
     "category": "library_workshop",
     "confidence": "medium",
-    "family_relevant": true,
+    "family_relevant": false,
     "feature_tags": [],
     "hash": "555c5b107bc9",
     "indoor_outdoor": "indoor",
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": "Dutch language learning activity",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -46429,7 +46421,7 @@
   "75c7e52e74": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas performance featuring music, dance and spoken word by Academie Lennik students supporting local charity.",
+    "blurb_en": "Christmas performance with music, spoken word and dance by academy students.",
     "category": "theatre_puppetry",
     "confidence": "high",
     "family_relevant": true,
@@ -46442,10 +46434,10 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Performance includes spoken word component.",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -46624,8 +46616,8 @@
   "76420f0115": {
     "age_max": 9,
     "age_min": 5,
-    "blurb_en": "Duo-workshop making natural Christmas decorations with parent and child.",
-    "category": "other",
+    "blurb_en": "Parent-child workshop making Christmas decorations from natural materials",
+    "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -46636,7 +46628,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Instructions and storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 30,
     "price_min_eur": 30,
@@ -47603,7 +47595,7 @@
   "78c0d42a3a": {
     "age_max": 18,
     "age_min": 12,
-    "blurb_en": "Film about a cemetery caretaker whose encounter with a police chief brings long-buried secrets to light.",
+    "blurb_en": "Drama film about a cemetery manager whose life changes when a police chief arrives.",
     "category": "film",
     "confidence": "high",
     "family_relevant": false,
@@ -47618,7 +47610,7 @@
     "price_max_eur": 12,
     "price_min_eur": 10,
     "price_type": "paid",
-    "primary_language": "fr"
+    "primary_language": "nl"
   },
   "78d06f33c2": {
     "age_max": 12,
@@ -48319,7 +48311,7 @@
   "7ad727e67d": {
     "age_max": 99,
     "age_min": 5,
-    "blurb_en": "A kids' disco concert featuring DJ Clara performing reggaeton with punk and feminist influences.",
+    "blurb_en": "DJ dance concert for families with breakfast included.",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
@@ -48331,7 +48323,7 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 10,
@@ -48387,7 +48379,7 @@
   "7af5319d52": {
     "age_max": 99,
     "age_min": 3,
-    "blurb_en": "Running and walking event with various distances, kids' races, and time tracking.",
+    "blurb_en": "Running and walking event with distances for runners and a kids race with age-based options.",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -48396,7 +48388,7 @@
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 8,
@@ -49642,6 +49634,28 @@
     "price_type": "paid",
     "primary_language": "nl"
   },
+  "7e5d2024ae": {
+    "age_max": 18,
+    "age_min": 4,
+    "blurb_en": "Open rehearsal of Swedish folk music on a farm, celebrating Santa Lucia.",
+    "category": "music_concert",
+    "confidence": "medium",
+    "family_relevant": true,
+    "feature_tags": [
+      "music"
+    ],
+    "hash": "97b416780fdd",
+    "indoor_outdoor": "outdoor",
+    "is_recurring_class": false,
+    "is_special_event": true,
+    "language_free": false,
+    "language_note": "Swedish folk music performed",
+    "model": "claude-haiku-4-5-20251001",
+    "price_max_eur": 0,
+    "price_min_eur": 0,
+    "price_type": "free",
+    "primary_language": "nl"
+  },
   "7e74a21324": {
     "age_max": 9,
     "age_min": 6,
@@ -49821,14 +49835,15 @@
     "primary_language": "nl"
   },
   "7ed096f17d": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Live Christmas music performance by local orchestras at the Christmas market",
+    "blurb_en": "Live Christmas music performance by local orchestras at the town center Christmas market.",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "music"
+      "music",
+      "christmas_market"
     ],
     "hash": "3890d668e150",
     "indoor_outdoor": "outdoor",
@@ -49932,8 +49947,8 @@
   "7f31beab7b": {
     "age_max": 6,
     "age_min": 3,
-    "blurb_en": "Parent-child craft workshop for ages 3-6 with extended family members.",
-    "category": "other",
+    "blurb_en": "Parent-child craft workshop for ages 3-6.",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -50086,11 +50101,11 @@
     "primary_language": "nl"
   },
   "7f90d46229": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Community vegetarian meal open to everyone with solidarity pricing on Tuesday lunchtimes.",
+    "blurb_en": "Community vegetarian meals with pay-what-you-can sliding-scale pricing.",
     "category": "market_food",
-    "confidence": "low",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
       "food"
@@ -50099,9 +50114,9 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": false,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 8,
     "price_min_eur": 3,
     "price_type": "paid",
@@ -50218,10 +50233,10 @@
     "primary_language": "nl"
   },
   "7fc5d24408": {
-    "age_max": 14,
-    "age_min": 6,
-    "blurb_en": "Lego-themed workshop or camp for children at a school in Vossem; few details available.",
-    "category": "holiday_camp",
+    "age_max": 15,
+    "age_min": 5,
+    "blurb_en": "Lego Master building workshop challenge at a school venue.",
+    "category": "museum_workshop",
     "confidence": "low",
     "family_relevant": true,
     "feature_tags": [
@@ -50557,7 +50572,7 @@
   "808b05ac1e": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas concert featuring performances by students of the Academie Haspengouw music academy.",
+    "blurb_en": "Christmas concert featuring music students from local academy.",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
@@ -50568,11 +50583,11 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -50711,7 +50726,7 @@
   "8141d74029": {
     "age_max": 15,
     "age_min": 6,
-    "blurb_en": "Exhibition featuring filmmaker Alice Guy's works at a museum.",
+    "blurb_en": "Museum exhibition about filmmaker Alice Guy at the Museum of Fantastic Art.",
     "category": "museum_exhibition",
     "confidence": "low",
     "family_relevant": true,
@@ -50726,7 +50741,7 @@
     "price_max_eur": 12,
     "price_min_eur": 12,
     "price_type": "paid",
-    "primary_language": "fr"
+    "primary_language": "multi"
   },
   "814759cb72": {
     "age_max": 10,
@@ -50751,22 +50766,21 @@
     "primary_language": "nl"
   },
   "818c7ca4ab": {
-    "age_max": 99,
+    "age_max": 14,
     "age_min": 4,
-    "blurb_en": "Workshop making and baking festive pumpkin cakes in a wood oven.",
+    "blurb_en": "Bake a decorated pumpkin pie in a wood oven at a heritage museum workshop",
     "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "crafts",
-      "food"
+      "crafts"
     ],
     "hash": "bbd96fd8b651",
     "indoor_outdoor": "both",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Instructions in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 15,
     "price_min_eur": 5,
@@ -50797,13 +50811,12 @@
   "818dec7479": {
     "age_max": 8,
     "age_min": 4,
-    "blurb_en": "Creative workshop where children learn about Beethoven and create colorful art inspired by his music.",
+    "blurb_en": "Creative music and art workshop for children and parents inspired by Beethoven",
     "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "music",
-      "crafts"
+      "music"
     ],
     "hash": "d8c6db3d41a2",
     "indoor_outdoor": "indoor",
@@ -51235,7 +51248,7 @@
   "8272a08ed3": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Museum exhibition with flexible admission pricing, suitable for visitors of all ages.",
+    "blurb_en": "Exhibition at the Royal Museum of Fine Arts.",
     "category": "museum_exhibition",
     "confidence": "low",
     "family_relevant": true,
@@ -51281,8 +51294,8 @@
   "8293aef8bc": {
     "age_max": 7,
     "age_min": 5,
-    "blurb_en": "Creative workshop using games and stories to teach art techniques with various materials",
-    "category": "other",
+    "blurb_en": "Creative fabric collage workshop with games, stories and art techniques.",
+    "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -51294,7 +51307,7 @@
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Conducted in Dutch; for Dutch-speaking children",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 195,
     "price_min_eur": 195,
@@ -51633,18 +51646,18 @@
   },
   "83e663a166": {
     "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Relaxation workshop for newcomers with childcare, supporting community integration in multiple languages.",
+    "age_min": 12,
+    "blurb_en": "Relaxation session for newcomers to the community with childcare provided.",
     "category": "other",
     "confidence": "medium",
-    "family_relevant": true,
+    "family_relevant": false,
     "feature_tags": [],
     "hash": "5e08f6d4309b",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "provided in multiple languages for newcomers",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -52265,13 +52278,15 @@
     "primary_language": "nl"
   },
   "859da5f196": {
-    "age_max": 18,
+    "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Core and strength fitness workout set to music for teenagers and adults.",
+    "blurb_en": "Core and muscle strength fitness class set to music for teenagers and adults",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [],
+    "feature_tags": [
+      "music"
+    ],
     "hash": "380402c9469d",
     "indoor_outdoor": "indoor",
     "is_recurring_class": true,
@@ -52487,8 +52502,8 @@
   "864fe109b3": {
     "age_max": 4,
     "age_min": 0,
-    "blurb_en": "Monthly cosy play and music mornings for children aged 0-4, with optional soup for €1.",
-    "category": "playground_indoor",
+    "blurb_en": "Monthly cosy play and music sessions for babies and toddlers aged 0-4, with optional soup for €1.",
+    "category": "other",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
@@ -52497,11 +52512,11 @@
     "hash": "0e32c96c2d5a",
     "indoor_outdoor": "indoor",
     "is_recurring_class": true,
-    "is_special_event": true,
-    "language_free": false,
+    "is_special_event": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001+verify",
-    "price_max_eur": 0,
+    "price_max_eur": 1,
     "price_min_eur": 0,
     "price_type": "free",
     "primary_language": "nl"
@@ -52890,12 +52905,12 @@
     "primary_language": "nl"
   },
   "872be54aaa": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Christmas craft workshop making wreaths and stars for all ages",
+    "blurb_en": "Creative crafting circle making Christmas decorations for chronically ill and caregivers.",
     "category": "museum_workshop",
     "confidence": "high",
-    "family_relevant": true,
+    "family_relevant": false,
     "feature_tags": [
       "crafts"
     ],
@@ -53810,9 +53825,9 @@
     "primary_language": "nl"
   },
   "8952843d31": {
-    "age_max": 18,
+    "age_max": 99,
     "age_min": 6,
-    "blurb_en": "Casual table tennis sessions for children and adults on Friday afternoons",
+    "blurb_en": "Drop-in ping pong sessions for children and adults with volunteer support.",
     "category": "sports_active",
     "confidence": "medium",
     "family_relevant": true,
@@ -53832,9 +53847,9 @@
   "89556d6cdc": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Basketball match between AB InBev Leuven Bears and Filou Oostende with family entertainment.",
+    "blurb_en": "Professional basketball game featuring AB InBev Leuven Bears in the BNXT League.",
     "category": "sports_active",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "36731c85b84d",
@@ -53967,7 +53982,7 @@
   "89a0719d63": {
     "age_max": 99,
     "age_min": 16,
-    "blurb_en": "Documentary about a child trapped during the Gaza conflict and efforts to reach her.",
+    "blurb_en": "Documentary about the 2024 Gaza crisis and the story of six-year-old Hind Rajab.",
     "category": "film",
     "confidence": "high",
     "family_relevant": false,
@@ -53977,7 +53992,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Documentary about Gaza conflict and humanitarian crisis",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 5,
     "price_min_eur": 5,
@@ -55421,9 +55436,9 @@
     "primary_language": "nl"
   },
   "8d84551fc3": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Walk or run a 1.6km route through town with family and friends for charity.",
+    "blurb_en": "Running or walking event for a good cause, welcoming families and all ages.",
     "category": "sports_active",
     "confidence": "medium",
     "family_relevant": true,
@@ -55432,7 +55447,7 @@
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
@@ -55550,10 +55565,10 @@
     "primary_language": "nl"
   },
   "8dd5198ba8": {
-    "age_max": 4,
+    "age_max": 6,
     "age_min": 0,
-    "blurb_en": "Monthly play and creative workshops for young children 0-4 with clay work and storytelling.",
-    "category": "playground_indoor",
+    "blurb_en": "Monthly creative workshops for toddlers and families including pottery, games and storytelling",
+    "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -56413,7 +56428,7 @@
   "912de48ebe": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Contemporary dance performance by Rosas exploring Jacques Brel's music and theatrical presence.",
+    "blurb_en": "Contemporary dance piece exploring Jacques Brel's music, poetry, and theatrical presence.",
     "category": "theatre_puppetry",
     "confidence": "high",
     "family_relevant": true,
@@ -56737,13 +56752,12 @@
   "9214025bb5": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Two illuminated parades with horse carriages and tractors in a Christmas village.",
+    "blurb_en": "Two festive light parades with horse carriages and illuminated tractors through the village.",
     "category": "parade_seasonal",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "parade",
-      "christmas_market"
+      "parade"
     ],
     "hash": "cd07419b7b78",
     "indoor_outdoor": "outdoor",
@@ -56752,8 +56766,8 @@
     "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -56805,11 +56819,11 @@
     "primary_language": "nl"
   },
   "92324fa8bd": {
-    "age_max": 18,
-    "age_min": 2,
-    "blurb_en": "Parent workshop on preparing nutritious lunchboxes with recipes and tastings.",
+    "age_max": 99,
+    "age_min": 0,
+    "blurb_en": "Interactive workshop for parents about preparing healthy lunch boxes with tips and recipes.",
     "category": "other",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": false,
     "feature_tags": [
       "food"
@@ -58453,7 +58467,7 @@
   "96db46e844": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Open neighborhood community space with free access and an affordable Wednesday lunch.",
+    "blurb_en": "Free community drop-in space with wifi and optional affordable lunch on Wednesdays.",
     "category": "other",
     "confidence": "medium",
     "family_relevant": true,
@@ -58464,10 +58478,10 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": false,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001+verify",
-    "price_max_eur": 0,
+    "price_max_eur": 6,
     "price_min_eur": 0,
     "price_type": "free",
     "primary_language": "nl"
@@ -58541,7 +58555,7 @@
   "971922acef": {
     "age_max": 99,
     "age_min": 5,
-    "blurb_en": "Fitness class combining drumming and exercise on mini-trampolines to music for all ages.",
+    "blurb_en": "Group fitness class combining drumming movements set to music for all ages",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -58635,19 +58649,19 @@
   "976e4f6101": {
     "age_max": 99,
     "age_min": 7,
-    "blurb_en": "360-degree aerial acrobatics performance inspired by medieval bestiaries using light and shadow.",
+    "blurb_en": "Aerial acrobatics and shadow theatre creating a dreamlike 360-degree experience",
     "category": "theatre_puppetry",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
-      "dance",
-      "magic"
+      "magic",
+      "stories"
     ],
     "hash": "4cca935b9148",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 18,
@@ -58754,14 +58768,12 @@
   "982082a156": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Horse-drawn light procession through Haacht with illuminated carriages and refreshments.",
+    "blurb_en": "Illuminated horse-drawn carriages parade through Haacht creating festive atmosphere.",
     "category": "parade_seasonal",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
-      "parade",
-      "animals",
-      "food"
+      "parade"
     ],
     "hash": "089ad3466255",
     "indoor_outdoor": "outdoor",
@@ -58869,7 +58881,7 @@
   "98766bb4ae": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Community meeting about mobility and street safety in Heverlee, including space for children to play.",
+    "blurb_en": "Community meeting about neighborhood mobility, traffic safety, and urban planning.",
     "category": "other",
     "confidence": "high",
     "family_relevant": false,
@@ -59681,12 +59693,13 @@
   "9ac62f8c40": {
     "age_max": 10,
     "age_min": 3,
-    "blurb_en": "Christmas craft activity for ages 3-10 with family members at a community center.",
-    "category": "museum_workshop",
-    "confidence": "high",
+    "blurb_en": "Christmas craft session for children 3-10 with parents and grandparents.",
+    "category": "library_workshop",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
-      "crafts"
+      "crafts",
+      "christmas_market"
     ],
     "hash": "b98b806ae1e2",
     "indoor_outdoor": "indoor",
@@ -59944,8 +59957,8 @@
   },
   "9b480a63cb": {
     "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Live-recorded one-woman theatre show by Phoebe Waller-Bridge combining sharp humor with vulnerability.",
+    "age_min": 16,
+    "blurb_en": "Live recording of a one-woman comedy show about navigating adult relationships",
     "category": "film",
     "confidence": "medium",
     "family_relevant": false,
@@ -59955,7 +59968,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Performance in English",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 14.7,
     "price_min_eur": 11,
@@ -60047,14 +60060,15 @@
     "primary_language": "nl"
   },
   "9b7d610f8f": {
-    "age_max": 18,
+    "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Concert featuring Morphose Trio performing symphonic works accompanied by visual art installations.",
+    "blurb_en": "Morphose Trio performs symphonic works combined with storytelling and visual artwork.",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "music"
+      "music",
+      "stories"
     ],
     "hash": "b8a757bc890f",
     "indoor_outdoor": "indoor",
@@ -60344,18 +60358,19 @@
   "9beee9ad73": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Poetic dance duet between father and daughter exploring beauty, vulnerability and humor through movement.",
+    "blurb_en": "Dance duet between father and daughter exploring beauty, vulnerability and growth",
     "category": "theatre_puppetry",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "dance"
+      "dance",
+      "stories"
     ],
     "hash": "2e93405ccb20",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 24,
@@ -60413,7 +60428,7 @@
   "9c32b00bb2": {
     "age_max": 5,
     "age_min": 2,
-    "blurb_en": "Year-end party at a toddler play group featuring games, refreshments, and storytelling.",
+    "blurb_en": "Year-end party at toddler play center with bingo, drinks, and story.",
     "category": "playground_indoor",
     "confidence": "high",
     "family_relevant": true,
@@ -61192,8 +61207,8 @@
   "9e30dddfee": {
     "age_max": 7,
     "age_min": 4,
-    "blurb_en": "Library story hour with adventures for ages 4-7, followed by a craft activity.",
-    "category": "storytelling",
+    "blurb_en": "Library story hour with craft activity for children ages 4-7.",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -61259,18 +61274,19 @@
   "9e6d176797": {
     "age_max": 3,
     "age_min": 0,
-    "blurb_en": "Music and movement session for babies with singing, instruments, and games in small groups.",
+    "blurb_en": "Music and movement activity for babies featuring songs, props and interactive play",
     "category": "music_concert",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "music"
+      "music",
+      "dance"
     ],
     "hash": "784c1ecc6da0",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": false,
-    "is_special_event": true,
-    "language_free": false,
+    "is_recurring_class": true,
+    "is_special_event": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 20,
@@ -61442,19 +61458,20 @@
   },
   "9eb1615294": {
     "age_max": 99,
-    "age_min": 6,
-    "blurb_en": "Poetic dance duet between father and daughter exploring beauty, vulnerability and humor through movement.",
+    "age_min": 7,
+    "blurb_en": "Dance performance exploring the relationship between a father and daughter",
     "category": "theatre_puppetry",
     "confidence": "low",
     "family_relevant": true,
     "feature_tags": [
-      "dance"
+      "dance",
+      "stories"
     ],
     "hash": "e06c64f3cff1",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001+verify",
     "price_max_eur": null,
@@ -61488,9 +61505,9 @@
     "primary_language": "nl"
   },
   "9ebbc8a816": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Run or walk a 1.6km route through town for charity with families and friends.",
+    "blurb_en": "1.6km running/walking event for families and all ages, raising funds for charity.",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -61499,7 +61516,7 @@
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 8,
@@ -62004,13 +62021,14 @@
     "primary_language": "nl"
   },
   "a00748dae9": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Take a 360-degree video with Santa at the town hall.",
+    "blurb_en": "360-degree photo booth experience with Santa in a historic town hall.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
+      "costumes",
       "christmas_market"
     ],
     "hash": "9e69979aed7f",
@@ -62921,8 +62939,8 @@
   "a26cbe1e0c": {
     "age_max": 8,
     "age_min": 4,
-    "blurb_en": "Creative workshop series for young children to craft, discover and explore materials",
-    "category": "other",
+    "blurb_en": "Creative workshop series for children combining crafts and imaginative play.",
+    "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -62933,7 +62951,7 @@
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Conducted in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 108,
     "price_min_eur": 108,
@@ -63452,9 +63470,9 @@
     "primary_language": "nl"
   },
   "a3ee67397b": {
-    "age_max": 99,
+    "age_max": 12,
     "age_min": 0,
-    "blurb_en": "Year-end relay race for families with separate shorter courses for young children.",
+    "blurb_en": "End-of-year relay race with separate free kids races and paid team events.",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -63474,20 +63492,20 @@
   "a3fe95c1cf": {
     "age_max": 12,
     "age_min": 3,
-    "blurb_en": "Children decorate tractors and vehicles then race decorated balls down the river Voer.",
-    "category": "parade_seasonal",
-    "confidence": "high",
+    "blurb_en": "Children decorate tractors and bikes to parade, then race Christmas balls downriver.",
+    "category": "festival",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
       "parade",
-      "crafts",
-      "water_play"
+      "christmas_market",
+      "crafts"
     ],
     "hash": "e41bb944a446",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
@@ -64240,9 +64258,9 @@
     "primary_language": "nl"
   },
   "a64586716f": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Winter solstice celebration with bonfires, food, music and farm activities.",
+    "blurb_en": "Winter solstice celebration with bonfires, hay rides, food, and live music for families.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
@@ -64254,7 +64272,7 @@
     "indoor_outdoor": "both",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
@@ -64692,12 +64710,13 @@
   "a7387452ef": {
     "age_max": 99,
     "age_min": 4,
-    "blurb_en": "Christmas market stall selling decorative bird houses to support charity.",
+    "blurb_en": "Charity event selling decorative birdhouses to support homeless families during Christmas.",
     "category": "market_food",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market"
+      "christmas_market",
+      "food"
     ],
     "hash": "66063db1a951",
     "indoor_outdoor": "outdoor",
@@ -64706,23 +64725,23 @@
     "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
   "a74c427a25": {
-    "age_max": 99,
+    "age_max": 12,
     "age_min": 3,
-    "blurb_en": "Parent cafés with expert-guided discussion on parenting topics and free child activities.",
-    "category": "other",
-    "confidence": "high",
+    "blurb_en": "Parenting workshops with supervised child activities at a community center",
+    "category": "library_workshop",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "cec4b3f442aa",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": true,
-    "is_special_event": false,
+    "is_recurring_class": false,
+    "is_special_event": true,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
@@ -64798,9 +64817,9 @@
   },
   "a7953f2160": {
     "age_max": 99,
-    "age_min": 13,
-    "blurb_en": "Photo editing workshop teaching basic image manipulation and sharing techniques.",
-    "category": "other",
+    "age_min": 10,
+    "blurb_en": "Workshop on basic photo editing techniques using common devices to enhance and share photos.",
+    "category": "library_workshop",
     "confidence": "medium",
     "family_relevant": false,
     "feature_tags": [],
@@ -66071,13 +66090,11 @@
   "aa504f85fc": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "45-minute fitness class on mini-trampolines to music for ages 12+.",
+    "blurb_en": "Monday trampoline fitness class with music for ages 12+ working all muscle groups.",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [
-      "music"
-    ],
+    "feature_tags": [],
     "hash": "da2c25890fa5",
     "indoor_outdoor": "indoor",
     "is_recurring_class": true,
@@ -66376,7 +66393,7 @@
   "ab0686c98f": {
     "age_max": 6,
     "age_min": 3,
-    "blurb_en": "Movement and sports skills for young toddlers including balance exercises and games.",
+    "blurb_en": "Fall movement and sports program for preschoolers with varied weekly activities.",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -66850,11 +66867,11 @@
     "primary_language": "multi"
   },
   "ac74d8565e": {
-    "age_max": 15,
+    "age_max": 14,
     "age_min": 6,
-    "blurb_en": "After-school homework help session",
+    "blurb_en": "After-school homework support class for primary school students.",
     "category": "library_workshop",
-    "confidence": "medium",
+    "confidence": "low",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "3f93b0da07c7",
@@ -66912,9 +66929,9 @@
     "primary_language": "nl"
   },
   "ac8b41cabb": {
-    "age_max": 18,
-    "age_min": 12,
-    "blurb_en": "Film about a strict religious family in a Norwegian fjord facing community scrutiny over traditional parenting methods.",
+    "age_max": 99,
+    "age_min": 14,
+    "blurb_en": "Drama about a strict religious family in rural Norway exploring themes of tradition and parental discipline.",
     "category": "film",
     "confidence": "medium",
     "family_relevant": false,
@@ -66924,7 +66941,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Some screenings available with English subtitles.",
+    "language_note": "English subtitles available on Dec 21 screening",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 12,
     "price_min_eur": 10,
@@ -67083,8 +67100,8 @@
   },
   "acf699d71e": {
     "age_max": 99,
-    "age_min": 2,
-    "blurb_en": "Magical Christmas evening walk with lights, surprises, and timed entry slots.",
+    "age_min": 0,
+    "blurb_en": "Evening walk through a magical setting with lights, surprises and Christmas atmosphere.",
     "category": "guided_tour",
     "confidence": "high",
     "family_relevant": true,
@@ -67624,12 +67641,11 @@
   "ae5bb8cf44": {
     "age_max": 99,
     "age_min": 9,
-    "blurb_en": "Drama film about a young dancer navigating family pressure and her ambitions.",
-    "category": "film",
+    "blurb_en": "Theater production about a young dancer pursuing professional dreams amid family challenges.",
+    "category": "theatre_puppetry",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
-      "music",
       "dance"
     ],
     "hash": "cd141bdd694c",
@@ -67873,14 +67889,16 @@
   },
   "af43092a7b": {
     "age_max": 99,
-    "age_min": 3,
-    "blurb_en": "Winter light and sound art installation walk through the Botanical Garden with interactive nighttime elements.",
+    "age_min": 5,
+    "blurb_en": "Evening light and sound walk through the botanical garden with interactive artistic installations.",
     "category": "guided_tour",
     "confidence": "medium",
     "family_relevant": true,
-    "feature_tags": [],
+    "feature_tags": [
+      "stories"
+    ],
     "hash": "6fa2b68c3397",
-    "indoor_outdoor": "both",
+    "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": true,
@@ -68157,7 +68175,7 @@
   "aff8418e37": {
     "age_max": 12,
     "age_min": 6,
-    "blurb_en": "Creative video filmmaking workshop for primary school children using cameras and editing.",
+    "blurb_en": "Creative video-making workshop using cameras and editing techniques for primary school kids.",
     "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
@@ -69428,8 +69446,8 @@
   "b36499ddaa": {
     "age_max": 12,
     "age_min": 6,
-    "blurb_en": "Library story hour with winter theme followed by a craft activity.",
-    "category": "storytelling",
+    "blurb_en": "Winter-themed library story hour with craft activity.",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -69471,8 +69489,8 @@
   "b368448b3e": {
     "age_max": 9,
     "age_min": 7,
-    "blurb_en": "Creative art workshop exploring diverse artistic materials and expression for grade 2-4",
-    "category": "other",
+    "blurb_en": "Creative art workshop exploring materials and artistic expression for children.",
+    "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -69483,7 +69501,7 @@
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Conducted in Dutch; for Dutch-speaking children",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 195,
     "price_min_eur": 195,
@@ -69559,12 +69577,12 @@
     "primary_language": "nl"
   },
   "b3aac0ed37": {
-    "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Year-end themed flower arranging course.",
-    "category": "other",
+    "age_max": 18,
+    "age_min": 10,
+    "blurb_en": "Year-end flower arranging workshop at a youth center.",
+    "category": "library_workshop",
     "confidence": "low",
-    "family_relevant": false,
+    "family_relevant": true,
     "feature_tags": [
       "crafts"
     ],
@@ -69972,15 +69990,14 @@
     "primary_language": "nl"
   },
   "b4ab925ebd": {
-    "age_max": 12,
+    "age_max": 99,
     "age_min": 3,
-    "blurb_en": "Interactive puppet theatre show about stuffed animals with post-show creative workshop.",
+    "blurb_en": "Puppet show about stuffed animals with an interactive workshop, for ages 3+.",
     "category": "theatre_puppetry",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "puppet_show",
-      "crafts"
+      "puppet_show"
     ],
     "hash": "d23ee4fac629",
     "indoor_outdoor": "indoor",
@@ -70059,20 +70076,21 @@
   "b54771df25": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas shopping weekend with street performances, music and mini train rides.",
+    "blurb_en": "Shopping weekend with street theater, music, train rides, and Christmas atmosphere.",
     "category": "festival",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "train_ride",
-      "music"
+      "music",
+      "parade",
+      "train_ride"
     ],
     "hash": "e417bb575fe5",
-    "indoor_outdoor": "both",
+    "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
-    "language_note": null,
+    "language_free": false,
+    "language_note": "Street theater and music in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -70169,11 +70187,14 @@
   "b58b10d1c3": {
     "age_max": 12,
     "age_min": 6,
-    "blurb_en": "An animated film about an invisible boy with superpowers helping a police officer fight crime in the city.",
+    "blurb_en": "Animated film about a boy with superpowers helping a police officer.",
     "category": "film",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
-    "feature_tags": [],
+    "feature_tags": [
+      "stories",
+      "costumes"
+    ],
     "hash": "e6424b1b8963",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
@@ -70325,8 +70346,8 @@
   },
   "b604afe5e0": {
     "age_max": 11,
-    "age_min": 6,
-    "blurb_en": "Story reading with decorations and gifts during winter holiday.",
+    "age_min": 5,
+    "blurb_en": "Winter story time at library with festive decoration and gifts for children",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -70338,7 +70359,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -70656,9 +70677,9 @@
     "primary_language": "nl"
   },
   "b6e0d95f81": {
-    "age_max": 18,
+    "age_max": 99,
     "age_min": 12,
-    "blurb_en": "A prequel following young Haymitch from District 12 competing in the 50th Hunger Games.",
+    "blurb_en": "Hunger Games prequel following a young Haymitch competing in the 50th annual games.",
     "category": "film",
     "confidence": "high",
     "family_relevant": true,
@@ -70836,9 +70857,9 @@
   "b7a322baa8": {
     "age_max": 2,
     "age_min": 0,
-    "blurb_en": "Movement and play sessions for parent-child bonding and development of motor and social skills.",
+    "blurb_en": "Parent-child movement and development sessions supporting early childhood growth.",
     "category": "library_workshop",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "e847b0710760",
@@ -70848,8 +70869,8 @@
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -71054,6 +71075,28 @@
     "price_type": "free",
     "primary_language": "nl"
   },
+  "b8020aa0e4": {
+    "age_max": 9,
+    "age_min": 6,
+    "blurb_en": "Twice-weekly reading workshop helping children practice at their own pace.",
+    "category": "library_workshop",
+    "confidence": "high",
+    "family_relevant": true,
+    "feature_tags": [
+      "stories"
+    ],
+    "hash": "c845907cf9a1",
+    "indoor_outdoor": "indoor",
+    "is_recurring_class": true,
+    "is_special_event": false,
+    "language_free": false,
+    "language_note": null,
+    "model": "claude-haiku-4-5-20251001",
+    "price_max_eur": null,
+    "price_min_eur": null,
+    "price_type": "unknown",
+    "primary_language": "nl"
+  },
   "b80df17375": {
     "age_max": 11,
     "age_min": 6,
@@ -71253,12 +71296,13 @@
   "b8a04e37da": {
     "age_max": 5,
     "age_min": 4,
-    "blurb_en": "Coding and creative design workshop series for kindergarten kids, introducing programming and computational thinking.",
-    "category": "other",
+    "blurb_en": "After-school coding and computational thinking workshops for kindergarten-age children.",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "crafts"
+      "crafts",
+      "science"
     ],
     "hash": "24336ea1b506",
     "indoor_outdoor": "indoor",
@@ -71503,13 +71547,13 @@
   "b95e5a6139": {
     "age_max": 8,
     "age_min": 4,
-    "blurb_en": "Musical story about a shrimp building sandcastles and discovering friendship, based on a picture book.",
+    "blurb_en": "Musical performance based on children's book about friendship and self-acceptance.",
     "category": "theatre_puppetry",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "stories",
-      "music"
+      "music",
+      "stories"
     ],
     "hash": "872f53328343",
     "indoor_outdoor": "indoor",
@@ -71518,8 +71562,8 @@
     "language_free": false,
     "language_note": "Performance in Dutch",
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -71682,7 +71726,7 @@
   "b9ea1e9304": {
     "age_max": 5,
     "age_min": 3,
-    "blurb_en": "Special December story hour with heartwarming tales and craft activity at a library.",
+    "blurb_en": "Story hour with heartwarming tales followed by craft activities to share.",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -71697,8 +71741,8 @@
     "language_free": false,
     "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -72138,11 +72182,11 @@
     "primary_language": "nl"
   },
   "bb2e650a6c": {
-    "age_max": 3,
+    "age_max": 4,
     "age_min": 1,
-    "blurb_en": "Music and dance party for toddlers with caregivers.",
+    "blurb_en": "Free dance party for toddlers to experience music and movement with caregivers",
     "category": "music_concert",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
       "music",
@@ -72155,8 +72199,8 @@
     "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -72815,29 +72859,30 @@
     "primary_language": "nl"
   },
   "bd50f79dc8": {
-    "age_max": 10,
+    "age_max": 12,
     "age_min": 4,
-    "blurb_en": "Afternoon festival with music, dance, costumes, make-up, food and games for children.",
+    "blurb_en": "Children's festival afternoon with dress-up, face painting, food and cooperative dance games",
     "category": "festival",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "music",
-      "dance",
+      "face_painting",
       "costumes",
-      "face_painting"
+      "dance",
+      "food",
+      "music"
     ],
     "hash": "a4eb5e660a46",
-    "indoor_outdoor": "both",
+    "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
-    "primary_language": "nl"
+    "primary_language": "multi"
   },
   "bd520fee20": {
     "age_max": 12,
@@ -73087,7 +73132,7 @@
   "bde5756507": {
     "age_max": 6,
     "age_min": 3,
-    "blurb_en": "Theatre performance for young children ages 3-6.",
+    "blurb_en": "Theatre performance for young children at Théâtre La montagne magique.",
     "category": "theatre_puppetry",
     "confidence": "low",
     "family_relevant": true,
@@ -73175,8 +73220,8 @@
   "be274e9756": {
     "age_max": 2,
     "age_min": 0,
-    "blurb_en": "A parent-baby musical awakening workshop for infants and young toddlers aged 0-18 months.",
-    "category": "museum_workshop",
+    "blurb_en": "Parent-baby music class for infants ages 0-18 months.",
+    "category": "other",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -73309,9 +73354,9 @@
   "be6988868c": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas market with food stalls, animation and Santa on the community square",
-    "category": "festival",
-    "confidence": "medium",
+    "blurb_en": "Christmas market with food, stalls, entertainment and visit from Santa Claus.",
+    "category": "market_food",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
       "christmas_market",
@@ -73321,7 +73366,7 @@
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
@@ -73940,15 +73985,15 @@
     "primary_language": "nl"
   },
   "c021187ede": {
-    "age_max": 18,
+    "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas market with food, shopping, carnival rides, and Santa gift distribution.",
+    "blurb_en": "Christmas market with decorations, gifts, food stalls and visit from Santa Claus with gifts.",
     "category": "market_food",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
       "christmas_market",
-      "kermis"
+      "food"
     ],
     "hash": "e3e800ba76fb",
     "indoor_outdoor": "outdoor",
@@ -73957,8 +74002,8 @@
     "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -74261,21 +74306,20 @@
     "primary_language": "nl"
   },
   "c0c06520ed": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Christmas festival with live music, performances, and food.",
+    "blurb_en": "Evening music festival with local performers and live band on a town square.",
     "category": "festival",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
-      "music",
-      "christmas_market"
+      "music"
     ],
     "hash": "c0616bc614ad",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
@@ -74332,15 +74376,15 @@
   "c0e9875e26": {
     "age_max": 18,
     "age_min": 10,
-    "blurb_en": "Guided cycling trips of 30 or 60 kilometers led by Guido Geldhof.",
-    "category": "sports_active",
+    "blurb_en": "Guided cycling tours led by experienced guide through Oost-Vlaanderen countryside.",
+    "category": "guided_tour",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "72022aa6d387",
     "indoor_outdoor": "outdoor",
-    "is_recurring_class": false,
-    "is_special_event": true,
+    "is_recurring_class": true,
+    "is_special_event": false,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
@@ -74464,7 +74508,7 @@
   "c174333a42": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Festive parade of 30 illuminated tractors through the village.",
+    "blurb_en": "Annual procession of illuminated tractors through the village to bring light and festive mood.",
     "category": "parade_seasonal",
     "confidence": "high",
     "family_relevant": true,
@@ -74478,8 +74522,8 @@
     "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -74530,7 +74574,7 @@
   "c1a35b9557": {
     "age_max": 5,
     "age_min": 2,
-    "blurb_en": "Parent-child yoga classes for ages 2-5 with certified instructor.",
+    "blurb_en": "Parent-child yoga classes with certified instructor for toddlers and young children",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -74540,7 +74584,7 @@
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Classes conducted in Dutch; exercises demonstrated visually",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -74548,9 +74592,9 @@
     "primary_language": "nl"
   },
   "c1b3b80fc0": {
-    "age_max": 12,
-    "age_min": 9,
-    "blurb_en": "Event titled 'Heka' held at a cultural centre, details not specified.",
+    "age_max": 99,
+    "age_min": 0,
+    "blurb_en": "Event at Centre Culturel d'Uccle.",
     "category": "other",
     "confidence": "low",
     "family_relevant": true,
@@ -74569,10 +74613,10 @@
   },
   "c1b50e2e21": {
     "age_max": 18,
-    "age_min": 12,
-    "blurb_en": "Workshop on self-image and mental resilience for young people.",
-    "category": "other",
-    "confidence": "low",
+    "age_min": 11,
+    "blurb_en": "Workshop on self-image and mental resilience, part of a mental health recovery program.",
+    "category": "library_workshop",
+    "confidence": "medium",
     "family_relevant": false,
     "feature_tags": [],
     "hash": "7a287c47b718",
@@ -75096,9 +75140,9 @@
     "primary_language": "multi"
   },
   "c2ad8eae93": {
-    "age_max": 18,
-    "age_min": 0,
-    "blurb_en": "Author discussion on addiction recovery and finding balance after trauma.",
+    "age_max": 99,
+    "age_min": 18,
+    "blurb_en": "Author presents memoir about personal recovery from alcoholism, resilience and healing",
     "category": "other",
     "confidence": "high",
     "family_relevant": false,
@@ -75562,7 +75606,7 @@
   "c3e2f2af58": {
     "age_max": 7,
     "age_min": 2,
-    "blurb_en": "Free story reading hour for children at the library.",
+    "blurb_en": "Free story hour at library with no registration required for young children",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -75574,7 +75618,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -75718,14 +75762,15 @@
     "primary_language": "nl"
   },
   "c45f2cb40f": {
-    "age_max": 11,
+    "age_max": 12,
     "age_min": 9,
-    "blurb_en": "VR game design and game development workshop series for children grades 4-6.",
-    "category": "other",
+    "blurb_en": "After-school VR detective and game design workshops for upper elementary students.",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "crafts"
+      "crafts",
+      "science"
     ],
     "hash": "7e26fa1300a0",
     "indoor_outdoor": "indoor",
@@ -75765,9 +75810,9 @@
     "primary_language": "nl"
   },
   "c465dde36e": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 7,
-    "blurb_en": "Film about a boy who discovers his grandfather is Santa Claus.",
+    "blurb_en": "Film about a boy discovering his grandfather is Santa and finding a magical snow globe.",
     "category": "film",
     "confidence": "high",
     "family_relevant": true,
@@ -75777,7 +75822,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Film in Dutch.",
+    "language_note": "Film in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 4,
     "price_min_eur": 4,
@@ -75978,9 +76023,9 @@
   "c4deffbc91": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Yoga classes for all experience levels focusing on strength, flexibility, and posture.",
+    "blurb_en": "Yoga classes for all levels focusing on strength, flexibility and posture.",
     "category": "sports_active",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "c3f6c4e319cd",
@@ -75993,7 +76038,7 @@
     "price_max_eur": 50,
     "price_min_eur": 50,
     "price_type": "paid",
-    "primary_language": "multi"
+    "primary_language": "nl"
   },
   "c4f0a08413": {
     "age_max": 99,
@@ -76020,9 +76065,9 @@
   "c4f11c57f0": {
     "age_max": 12,
     "age_min": 8,
-    "blurb_en": "Support group for children 8-12 whose parents have mental health conditions or addiction.",
+    "blurb_en": "Support group for children whose parents have mental health issues or addiction problems",
     "category": "other",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "b29d8349ab98",
@@ -76167,8 +76212,8 @@
   "c56e37e41f": {
     "age_max": 18,
     "age_min": 7,
-    "blurb_en": "Chess lessons at a library for beginners and advanced players, ages 7-18.",
-    "category": "sports_active",
+    "blurb_en": "Chess instruction for beginners and advanced players at the library.",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
@@ -76252,7 +76297,7 @@
   "c5dce3ef97": {
     "age_max": 12,
     "age_min": 3,
-    "blurb_en": "Theater show for children featuring the adventures of Fanfan.",
+    "blurb_en": "Puppet theatre performance for young children at a Brussels arts venue.",
     "category": "theatre_puppetry",
     "confidence": "low",
     "family_relevant": true,
@@ -76264,7 +76309,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Theatre performance; content language unclear from minimal description",
     "model": "claude-haiku-4-5-20251001+verify",
     "price_max_eur": 8,
     "price_min_eur": 8,
@@ -76294,16 +76339,19 @@
   "c5ff26fb54": {
     "age_max": 8,
     "age_min": 4,
-    "blurb_en": "Expressive slapstick performance about two figures discovering color and magic.",
+    "blurb_en": "Physical comedy performance about discovering colour through mess and play",
     "category": "theatre_puppetry",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [],
+    "feature_tags": [
+      "dance",
+      "music"
+    ],
     "hash": "b57a39636476",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 8,
@@ -76602,15 +76650,13 @@
     "primary_language": "nl"
   },
   "c6c77ca0b5": {
-    "age_max": 99,
+    "age_max": 12,
     "age_min": 6,
-    "blurb_en": "An animated film about a shy bat named Benjamin who overcomes his fears through love.",
+    "blurb_en": "Animated film about a shy bat who discovers courage through love.",
     "category": "film",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [
-      "stories"
-    ],
+    "feature_tags": [],
     "hash": "83459b4a99b5",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
@@ -76754,13 +76800,12 @@
   "c774c8f01c": {
     "age_max": 12,
     "age_min": 8,
-    "blurb_en": "Multi-week coding workshop teaching game design and digital art with AI exploration.",
+    "blurb_en": "Multi-week programming course for kids teaching coding, games, digital art, and AI concepts.",
     "category": "other",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "crafts",
-      "science"
+      "crafts"
     ],
     "hash": "2ac6a0f56363",
     "indoor_outdoor": "indoor",
@@ -77400,7 +77445,7 @@
   "c92e1cbb37": {
     "age_max": 99,
     "age_min": 10,
-    "blurb_en": "Physical theatre with acrobats and their fathers exploring the metaphor of carrying each other.",
+    "blurb_en": "Acrobatic theatre about the relationship between fathers and sons with live performance and documentary.",
     "category": "theatre_puppetry",
     "confidence": "high",
     "family_relevant": true,
@@ -77485,14 +77530,15 @@
   "c96e3b8e0b": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "School Christmas market with crafts, performances, and food.",
+    "blurb_en": "School Christmas fair with choir performances, craft hunt, and festive food.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market",
+      "music",
       "crafts",
-      "music"
+      "food",
+      "christmas_market"
     ],
     "hash": "e8485545c14e",
     "indoor_outdoor": "both",
@@ -77872,7 +77918,7 @@
   "ca28d49d3f": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Library craft workshop making lanterns for World Light Day memorial.",
+    "blurb_en": "Craft workshop to make lanterns for World Light Day memorial, for all ages at library.",
     "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
@@ -77962,12 +78008,11 @@
   "ca5dacb7a9": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas market with local traders, food, drink and entertainment at Vuurmolen in Overijse.",
+    "blurb_en": "Christmas market with local vendors, food stands, music and entertainment.",
     "category": "market_food",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market",
       "food",
       "music"
     ],
@@ -77975,12 +78020,12 @@
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
-    "price_type": "unknown",
+    "price_type": "free",
     "primary_language": "nl"
   },
   "ca731effc5": {
@@ -78595,7 +78640,7 @@
   "cbe5ae3e83": {
     "age_max": 11,
     "age_min": 2,
-    "blurb_en": "Story reading session at a library for young children.",
+    "blurb_en": "Regular story time at library on Wednesdays and Saturdays with engaging stories",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -78607,10 +78652,10 @@
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -78890,6 +78935,29 @@
     "price_max_eur": 0,
     "price_min_eur": 0,
     "price_type": "free",
+    "primary_language": "nl"
+  },
+  "ccbbf5e338": {
+    "age_max": 12,
+    "age_min": 9,
+    "blurb_en": "Weekly theatre workshop exploring improvisation, movement, and role-play.",
+    "category": "theatre_puppetry",
+    "confidence": "high",
+    "family_relevant": true,
+    "feature_tags": [
+      "dance",
+      "stories"
+    ],
+    "hash": "0cbfe55c41da",
+    "indoor_outdoor": "indoor",
+    "is_recurring_class": true,
+    "is_special_event": false,
+    "language_free": false,
+    "language_note": null,
+    "model": "claude-haiku-4-5-20251001",
+    "price_max_eur": 102,
+    "price_min_eur": 102,
+    "price_type": "paid",
     "primary_language": "nl"
   },
   "ccd875cd12": {
@@ -79290,10 +79358,10 @@
   "cdc00e28c1": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Contemporary dance performance by Rosas exploring Jacques Brel's music and theatrical presence.",
+    "blurb_en": "Contemporary dance by Anne Teresa De Keersmaeker exploring the music and poetry of Jacques Brel.",
     "category": "theatre_puppetry",
     "confidence": "medium",
-    "family_relevant": false,
+    "family_relevant": true,
     "feature_tags": [
       "dance",
       "music"
@@ -79836,18 +79904,19 @@
   "cf1febd9d1": {
     "age_max": 9,
     "age_min": 0,
-    "blurb_en": "Santa meets children at a library in Zaventem, distributing gifts to those aged 0-9.",
-    "category": "guided_tour",
+    "blurb_en": "Santa Claus visit with gifts for children up to age 9.",
+    "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "costumes"
+      "costumes",
+      "christmas_market"
     ],
     "hash": "a9689145379e",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
@@ -79901,23 +79970,24 @@
   "cf3f50a632": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas market with 75 stalls, local treats, soup, hot drinks and animation.",
+    "blurb_en": "Christmas market with 75 craft stalls, food vendors, drinks and local entertainment.",
     "category": "market_food",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market",
-      "food"
+      "food",
+      "music",
+      "christmas_market"
     ],
     "hash": "f1acfb81e430",
-    "indoor_outdoor": "outdoor",
+    "indoor_outdoor": "both",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001+verify",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -80144,8 +80214,8 @@
   },
   "cf9a4aa59c": {
     "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Drop-in weaving workshop where participants contribute threads to a collective artwork during exhibition.",
+    "age_min": 6,
+    "blurb_en": "Free weaving workshop to participate in a collective textile artwork",
     "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
@@ -80303,7 +80373,7 @@
   "d02e673282": {
     "age_max": 9,
     "age_min": 6,
-    "blurb_en": "Theatre performance for children ages 6-9.",
+    "blurb_en": "Theatre performance for children at La Vénerie.",
     "category": "theatre_puppetry",
     "confidence": "low",
     "family_relevant": true,
@@ -80898,7 +80968,7 @@
   "d29cc15a46": {
     "age_max": 7,
     "age_min": 3,
-    "blurb_en": "Weekly story reading hour for children with rewards at library.",
+    "blurb_en": "Regular Saturday story time at library with reward card system for children",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
@@ -80907,10 +80977,10 @@
     ],
     "hash": "5ac87dda2a05",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": false,
+    "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -80920,7 +80990,7 @@
   "d2a4e737f5": {
     "age_max": 12,
     "age_min": 6,
-    "blurb_en": "After-school Mad Science program for elementary school children",
+    "blurb_en": "After-school Mad Science program teaching hands-on experiments and science concepts.",
     "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
@@ -81138,10 +81208,10 @@
   "d3470b75bd": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Piano concert: Vanessa Wagner performs Philip Glass's minimalist Études pour piano.",
+    "blurb_en": "Piano concert of Philip Glass études performed by French pianist Vanessa Wagner.",
     "category": "music_concert",
     "confidence": "high",
-    "family_relevant": true,
+    "family_relevant": false,
     "feature_tags": [
       "music"
     ],
@@ -81149,7 +81219,7 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 25,
@@ -81634,8 +81704,8 @@
   },
   "d4ec4f41bc": {
     "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Exhibition exploring artistic exchange between Italy and the Low Countries in 16th-century Renaissance.",
+    "age_min": 6,
+    "blurb_en": "Museum exhibition of 16th-century Renaissance art exchange between Italy and Flanders",
     "category": "museum_exhibition",
     "confidence": "medium",
     "family_relevant": true,
@@ -81834,13 +81904,11 @@
   "d560079307": {
     "age_max": 9,
     "age_min": 6,
-    "blurb_en": "Storytelling performance titled 'Cœur de patate' by Jeanne Guillou for children ages 6-9.",
-    "category": "storytelling",
+    "blurb_en": "Children's theatre performance for young audiences.",
+    "category": "theatre_puppetry",
     "confidence": "low",
     "family_relevant": true,
-    "feature_tags": [
-      "stories"
-    ],
+    "feature_tags": [],
     "hash": "7edbf8f3ba64",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
@@ -82404,7 +82472,7 @@
   "d66a260e09": {
     "age_max": 12,
     "age_min": 3,
-    "blurb_en": "Weekly swimming lessons for children ages 3-12 at the municipal pool, recurring series.",
+    "blurb_en": "Recurring swimming lessons for children at the municipal pool.",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -82820,11 +82888,13 @@
   "d76eb87eb6": {
     "age_max": 99,
     "age_min": 4,
-    "blurb_en": "Guided scenic walk through Hoksem village with local stories and history.",
+    "blurb_en": "Guided nature walk exploring hidden stories and landscape of Hoksem village in the Belgian countryside.",
     "category": "guided_tour",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [],
+    "feature_tags": [
+      "stories"
+    ],
     "hash": "143556ee5a33",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
@@ -83222,9 +83292,9 @@
     "primary_language": "nl"
   },
   "d86a27d1d7": {
-    "age_max": 12,
-    "age_min": 1,
-    "blurb_en": "Indoor play area with ball pit, climbing structures and craft activities for children",
+    "age_max": 10,
+    "age_min": 2,
+    "blurb_en": "Indoor play area with ball pit, climbing course, construction materials, and craft activities for young children.",
     "category": "playground_indoor",
     "confidence": "high",
     "family_relevant": true,
@@ -83312,7 +83382,7 @@
   "d87ee74877": {
     "age_max": 9,
     "age_min": 6,
-    "blurb_en": "Theatre performance for children ages 6-9.",
+    "blurb_en": "Theatre performance for children at Théâtre La montagne magique.",
     "category": "theatre_puppetry",
     "confidence": "low",
     "family_relevant": true,
@@ -83352,13 +83422,16 @@
     "primary_language": "nl"
   },
   "d891c8191e": {
-    "age_max": 18,
+    "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Step-aerobic fitness class for teenagers and adults improving strength and endurance.",
+    "blurb_en": "Step aerobics fitness class set to music for teenagers and adults",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [],
+    "feature_tags": [
+      "music",
+      "dance"
+    ],
     "hash": "2f03539c4fd2",
     "indoor_outdoor": "indoor",
     "is_recurring_class": true,
@@ -83417,7 +83490,7 @@
   "d8a30297d5": {
     "age_max": 4,
     "age_min": 2,
-    "blurb_en": "Gymnastics classes for preschoolers at the community center.",
+    "blurb_en": "Toddler gymnastics class with climbing, games, and free play in a safe environment.",
     "category": "sports_active",
     "confidence": "medium",
     "family_relevant": true,
@@ -83426,7 +83499,7 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": true,
     "is_special_event": false,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 120,
@@ -83592,7 +83665,7 @@
   "d92dac1ec5": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Self-guided photo hunt through farm grounds from September through December.",
+    "blurb_en": "Self-guided autumn photo hunt at a farm, available throughout fall months.",
     "category": "guided_tour",
     "confidence": "medium",
     "family_relevant": true,
@@ -83603,7 +83676,7 @@
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
+    "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
@@ -84230,10 +84303,10 @@
   },
   "da77e27b1d": {
     "age_max": 99,
-    "age_min": 16,
-    "blurb_en": "Theatre piece exploring what cisgender heterosexual men can learn from queer communities about relationships.",
+    "age_min": 12,
+    "blurb_en": "Theatre exploring masculinity and sexuality through perspectives from the LGBTQ+ community.",
     "category": "theatre_puppetry",
-    "confidence": "low",
+    "confidence": "high",
     "family_relevant": false,
     "feature_tags": [],
     "hash": "1387cd48d81d",
@@ -84242,7 +84315,7 @@
     "is_special_event": true,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
@@ -85340,8 +85413,8 @@
   "dda5cec7a0": {
     "age_max": 11,
     "age_min": 6,
-    "blurb_en": "Family workshop learning book conservation and protection techniques at a university library.",
-    "category": "library_workshop",
+    "blurb_en": "Family workshop exploring book conservation and preservation at a university library.",
+    "category": "museum_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -85777,11 +85850,11 @@
   },
   "de3638f0bf": {
     "age_max": 99,
-    "age_min": 14,
-    "blurb_en": "Theatre production about a plumber's family navigating dreams, sacrifice, and loss.",
+    "age_min": 12,
+    "blurb_en": "Theater production about a plumber's rise to success and its impact on his family relationships.",
     "category": "theatre_puppetry",
     "confidence": "medium",
-    "family_relevant": true,
+    "family_relevant": false,
     "feature_tags": [],
     "hash": "4ae5d5dc5d0f",
     "indoor_outdoor": "indoor",
@@ -85798,7 +85871,7 @@
   "de37acdf65": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Evening tractor parade with lights and decorations celebrating Christmas.",
+    "blurb_en": "Illuminated Christmas tractor parade through Bierbeek, now in its seventh year.",
     "category": "parade_seasonal",
     "confidence": "high",
     "family_relevant": true,
@@ -86097,24 +86170,24 @@
     "primary_language": "nl"
   },
   "dee3698135": {
-    "age_max": 18,
-    "age_min": 3,
-    "blurb_en": "Self-guided Advent activity course for families with creative challenges and tasks",
+    "age_max": 99,
+    "age_min": 0,
+    "blurb_en": "Interactive Advent course with activities and tasks for families, duration 30-45 minutes.",
     "category": "other",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "treasure_hunt"
+      "crafts"
     ],
     "hash": "2121580b2d3c",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Instructions in Dutch; activities involve creative challenges",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -86676,7 +86749,7 @@
   "e02912b4cb": {
     "age_max": 18,
     "age_min": 12,
-    "blurb_en": "Documentary about jazz pianist Bill Evans, a legendary trio, and the tragic event that changed everything in 1961.",
+    "blurb_en": "Documentary about jazz pianist Bill Evans and his legendary trio performances.",
     "category": "film",
     "confidence": "high",
     "family_relevant": false,
@@ -87022,21 +87095,21 @@
   "e0a8f5c9d4": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Shopping weekend with street theatre, train rides, organ music, and balloon art.",
-    "category": "market_food",
-    "confidence": "high",
+    "blurb_en": "Shopping event in town center with street entertainment, children's train ride, music, and animation.",
+    "category": "festival",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
       "music",
-      "train_ride",
-      "costumes"
+      "food",
+      "train_ride"
     ],
     "hash": "e65d52f121e9",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Street theatre component requires Dutch; music and rides are language-free.",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -87737,10 +87810,10 @@
   "e2c68dbe79": {
     "age_max": 99,
     "age_min": 12,
-    "blurb_en": "Musical concert: poetic storytelling about Louis XIV and his relationships with music accompaniment.",
+    "blurb_en": "Intimate concert and narrative about the women of King Louis XIV's court",
     "category": "music_concert",
     "confidence": "high",
-    "family_relevant": true,
+    "family_relevant": false,
     "feature_tags": [
       "music"
     ],
@@ -87824,21 +87897,21 @@
   "e31a0b6702": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Multi-day Christmas festival with 26 chalets, local food, live performances and entertainment.",
+    "blurb_en": "Three-day Christmas festival with chalets, food stands, music and performances.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "christmas_market",
       "food",
-      "music"
+      "music",
+      "christmas_market"
     ],
     "hash": "0a6f56a482e4",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Live performances in Dutch.",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 5,
     "price_min_eur": 0,
@@ -88890,14 +88963,12 @@
   },
   "e5acd93c8d": {
     "age_max": 99,
-    "age_min": 2,
-    "blurb_en": "Winter walking event with tasks and activities for families supporting charity.",
+    "age_min": 0,
+    "blurb_en": "Winter walk with family and friends for a charitable cause, with games along the route.",
     "category": "guided_tour",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [
-      "treasure_hunt"
-    ],
+    "feature_tags": [],
     "hash": "4468fd03b94c",
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
@@ -88932,9 +89003,9 @@
     "primary_language": "nl"
   },
   "e5f60ddc05": {
-    "age_max": 18,
-    "age_min": 0,
-    "blurb_en": "First aid training for caregivers on responding to emergencies with babies and toddlers.",
+    "age_max": 99,
+    "age_min": 18,
+    "blurb_en": "First aid training for caregivers on responding to emergencies with babies and young children",
     "category": "other",
     "confidence": "medium",
     "family_relevant": false,
@@ -89003,13 +89074,11 @@
   "e602df92b1": {
     "age_max": 25,
     "age_min": 15,
-    "blurb_en": "Creative media workshop for teens making videos, podcasts, and social content about relationships and masculinity.",
-    "category": "library_workshop",
+    "blurb_en": "Media workshop where older teens make video, podcast and meme content",
+    "category": "other",
     "confidence": "medium",
     "family_relevant": false,
-    "feature_tags": [
-      "crafts"
-    ],
+    "feature_tags": [],
     "hash": "cee9f531c604",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
@@ -89152,12 +89221,13 @@
   "e67ce38fa5": {
     "age_max": 10,
     "age_min": 4,
-    "blurb_en": "Children's storytelling event with authors and illustrators, plus pancakes.",
+    "blurb_en": "Children's authors tell colorful stories about inclusive characters and families, with pancakes.",
     "category": "storytelling",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
-      "stories"
+      "stories",
+      "costumes"
     ],
     "hash": "b52885c759b9",
     "indoor_outdoor": "indoor",
@@ -89643,20 +89713,20 @@
     "primary_language": "nl"
   },
   "e79d755812": {
-    "age_max": 3,
+    "age_max": 2,
     "age_min": 0,
-    "blurb_en": "Drop-in support meetup for (expecting) parents and babies, with lunch and peer conversation.",
-    "category": "other",
-    "confidence": "low",
+    "blurb_en": "Support group for new and expecting parents with babies offering counseling and peer support.",
+    "category": "library_workshop",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "df1edc91b444",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": true,
-    "is_special_event": false,
+    "is_recurring_class": false,
+    "is_special_event": true,
     "language_free": false,
-    "language_note": "Dutch and French text provided",
-    "model": "claude-haiku-4-5-20251001+verify",
+    "language_note": "Offered in Dutch and French",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
     "price_min_eur": null,
     "price_type": "unknown",
@@ -90245,7 +90315,7 @@
   "e92d5aa469": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Cozy afternoon social gathering",
+    "blurb_en": "Warm community gathering afternoon with the Ganspoel social group.",
     "category": "other",
     "confidence": "low",
     "family_relevant": false,
@@ -90257,8 +90327,8 @@
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001+verify",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -90310,9 +90380,9 @@
   },
   "e942b0b909": {
     "age_max": 99,
-    "age_min": 10,
-    "blurb_en": "Opera film: Puccini's La Fanciulla del West about a California saloon keeper during the gold rush.",
-    "category": "film",
+    "age_min": 8,
+    "blurb_en": "Puccini opera about a saloon owner caught in a Wild West tale of love and danger",
+    "category": "music_concert",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
@@ -90356,7 +90426,7 @@
   "e951980c02": {
     "age_max": 99,
     "age_min": 6,
-    "blurb_en": "A community ping pong session for all ages with materials provided and volunteer coaching.",
+    "blurb_en": "Ping-pong session at a community center with equipment provided.",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -90365,7 +90435,7 @@
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": false,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": null,
@@ -91306,7 +91376,7 @@
   "eb742126b2": {
     "age_max": 99,
     "age_min": 14,
-    "blurb_en": "Lecture on the history and future of fruit cultivation in the Hageland region.",
+    "blurb_en": "Lecture on the history and evolution of fruit cultivation in the Hageland region.",
     "category": "other",
     "confidence": "high",
     "family_relevant": false,
@@ -92271,14 +92341,14 @@
   "ee33b87168": {
     "age_max": 18,
     "age_min": 0,
-    "blurb_en": "New Year celebration with children's entertainment, games, dancing, snacks and performances",
+    "blurb_en": "New Year celebration with children's party, entertainment, food, and dancing.",
     "category": "festival",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
       "music",
-      "dance",
-      "food"
+      "food",
+      "dance"
     ],
     "hash": "4338fa9a3dcc",
     "indoor_outdoor": "indoor",
@@ -92489,6 +92559,29 @@
     "price_type": "paid",
     "primary_language": "nl"
   },
+  "eefc4b4ebf": {
+    "age_max": 99,
+    "age_min": 12,
+    "blurb_en": "Latin dance fitness class combining merengue, salsa and reggaeton with aerobic exercise",
+    "category": "sports_active",
+    "confidence": "high",
+    "family_relevant": true,
+    "feature_tags": [
+      "music",
+      "dance"
+    ],
+    "hash": "3d1239294beb",
+    "indoor_outdoor": "indoor",
+    "is_recurring_class": true,
+    "is_special_event": false,
+    "language_free": false,
+    "language_note": null,
+    "model": "claude-haiku-4-5-20251001",
+    "price_max_eur": 60,
+    "price_min_eur": 60,
+    "price_type": "paid",
+    "primary_language": "nl"
+  },
   "ef11abc17d": {
     "age_max": 13,
     "age_min": 11,
@@ -92513,16 +92606,13 @@
     "primary_language": "nl"
   },
   "ef274f9ea8": {
-    "age_max": 18,
+    "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Community celebration of Christmas light display with snacks, drinks, and atmospheric music.",
-    "category": "festival",
+    "blurb_en": "Community Christmas lights switching-on ceremony with music and refreshments",
+    "category": "parade_seasonal",
     "confidence": "high",
     "family_relevant": true,
-    "feature_tags": [
-      "music",
-      "food"
-    ],
+    "feature_tags": [],
     "hash": "afba28203470",
     "indoor_outdoor": "both",
     "is_recurring_class": false,
@@ -92648,8 +92738,8 @@
   "efe12550dc": {
     "age_max": 12,
     "age_min": 3,
-    "blurb_en": "Story hour and craft activities at the public library for children",
-    "category": "library_workshop",
+    "blurb_en": "Story hour with crafts and games for children at a library.",
+    "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -92659,7 +92749,7 @@
     "hash": "0c15bea3943d",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
-    "is_special_event": false,
+    "is_special_event": true,
     "language_free": false,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
@@ -92912,8 +93002,8 @@
   "f086515fda": {
     "age_max": 99,
     "age_min": 16,
-    "blurb_en": "Tufting workshop teaching the technique to create a custom cushioned stool in an afternoon session.",
-    "category": "museum_workshop",
+    "blurb_en": "Craft workshop teaching the tufting technique to create a custom cushioned stool.",
+    "category": "library_workshop",
     "confidence": "low",
     "family_relevant": false,
     "feature_tags": [
@@ -93374,12 +93464,12 @@
     "primary_language": "nl"
   },
   "f169e1a8a7": {
-    "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Weekly community meal with vegetarian dishes and solidarity-based pricing, open to all ages.",
-    "category": "other",
+    "age_max": 9,
+    "age_min": 3,
+    "blurb_en": "Weekly community vegetarian kitchen with solidarity pricing for children and families",
+    "category": "market_food",
     "confidence": "medium",
-    "family_relevant": false,
+    "family_relevant": true,
     "feature_tags": [
       "food"
     ],
@@ -93389,7 +93479,7 @@
     "is_special_event": false,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 8,
     "price_min_eur": 3,
     "price_type": "paid",
@@ -93398,7 +93488,7 @@
   "f177bf5192": {
     "age_max": 9,
     "age_min": 6,
-    "blurb_en": "Theater parade for children ages 6-9.",
+    "blurb_en": "Children's theatre performance about a parade at a Brussels arts venue.",
     "category": "theatre_puppetry",
     "confidence": "low",
     "family_relevant": true,
@@ -94096,19 +94186,17 @@
   "f2e4d1fa94": {
     "age_max": 9,
     "age_min": 6,
-    "blurb_en": "A theatre performance for children titled 'The Duck and the Tulip' at a magical-themed theatre.",
+    "blurb_en": "Theater performance for children ages 6-9.",
     "category": "theatre_puppetry",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
-    "feature_tags": [
-      "stories"
-    ],
+    "feature_tags": [],
     "hash": "eb841647769e",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "In French",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 10,
     "price_min_eur": 8,
@@ -94413,8 +94501,8 @@
   },
   "f3c458b886": {
     "age_max": 99,
-    "age_min": 16,
-    "blurb_en": "Evening painting workshop exploring abstract art and mixed media with hands-on experimentation.",
+    "age_min": 0,
+    "blurb_en": "Abstract acrylic and mixed media painting workshop for adults focusing on creative process.",
     "category": "other",
     "confidence": "low",
     "family_relevant": false,
@@ -94594,14 +94682,16 @@
   "f4848e0d04": {
     "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Bingo game with prizes and refreshments at a senior day center.",
+    "blurb_en": "Bingo game afternoon with prizes and optional refreshments and snacks.",
     "category": "other",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": false,
-    "feature_tags": [],
+    "feature_tags": [
+      "food"
+    ],
     "hash": "ec0361301f93",
     "indoor_outdoor": "indoor",
-    "is_recurring_class": false,
+    "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
     "language_note": null,
@@ -94678,8 +94768,8 @@
   },
   "f4cc3dd8ca": {
     "age_max": 6,
-    "age_min": 5,
-    "blurb_en": "Physical skills and movement activities for older toddlers including climbing and catching.",
+    "age_min": 4,
+    "blurb_en": "Movement skills class for kindergarten children covering climbing, rolling, and ball sports",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -94761,23 +94851,22 @@
     "primary_language": "fr"
   },
   "f52765c0c4": {
-    "age_max": 99,
+    "age_max": 18,
     "age_min": 0,
-    "blurb_en": "Charity event with dance workshops, food and drinks supporting The Warmest Week foundation",
-    "category": "other",
+    "blurb_en": "Charity event with dance workshops, food, and drinks supporting warm homes for all, all ages welcome.",
+    "category": "festival",
     "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
       "dance",
-      "food",
-      "music"
+      "food"
     ],
     "hash": "bb1a589b298a",
     "indoor_outdoor": "indoor",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Dance workshops with Dutch instruction",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 2,
     "price_min_eur": 2,
@@ -95161,19 +95250,19 @@
   },
   "f5ea18f9d5": {
     "age_max": 99,
-    "age_min": 8,
-    "blurb_en": "Guided tour of the Verweven Landschappen art exhibition about landscapes and environmental connection.",
+    "age_min": 0,
+    "blurb_en": "90-minute guided tour of landscape artworks encouraging contemplation and connection with the environment.",
     "category": "guided_tour",
-    "confidence": "low",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [],
     "hash": "324c8aa645f1",
-    "indoor_outdoor": "both",
+    "indoor_outdoor": "indoor",
     "is_recurring_class": false,
-    "is_special_event": false,
+    "is_special_event": true,
     "language_free": false,
     "language_note": null,
-    "model": "claude-haiku-4-5-20251001+verify",
+    "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 16,
     "price_min_eur": 16,
     "price_type": "paid",
@@ -95535,9 +95624,9 @@
     "primary_language": "nl"
   },
   "f716934e36": {
-    "age_max": 12,
-    "age_min": 5,
-    "blurb_en": "Library science workshop for children to explore research methods and laboratory work.",
+    "age_max": 15,
+    "age_min": 7,
+    "blurb_en": "Science workshop where children conduct laboratory experiments.",
     "category": "library_workshop",
     "confidence": "low",
     "family_relevant": true,
@@ -95549,7 +95638,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": "Workshop conducted in French",
+    "language_note": "Conducted in French",
     "model": "claude-haiku-4-5-20251001+verify",
     "price_max_eur": null,
     "price_min_eur": null,
@@ -95580,9 +95669,9 @@
     "primary_language": "nl"
   },
   "f733185996": {
-    "age_max": 99,
-    "age_min": 0,
-    "blurb_en": "Reading group where a facilitator reads short stories and poetry",
+    "age_max": 18,
+    "age_min": 5,
+    "blurb_en": "Story reading circle featuring short stories and poetry with group discussion.",
     "category": "storytelling",
     "confidence": "medium",
     "family_relevant": true,
@@ -95594,10 +95683,10 @@
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Stories and poetry read in Dutch",
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -95649,23 +95738,22 @@
   "f742375381": {
     "age_max": 8,
     "age_min": 5,
-    "blurb_en": "STEM workshop introducing binary codes and logic through Bee-Bots for ages 5-8.",
+    "blurb_en": "Weekly workshop introducing children to logic and coding using Bee-Bot robots.",
     "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
-      "science",
-      "crafts"
+      "science"
     ],
     "hash": "305553cfed90",
     "indoor_outdoor": "indoor",
     "is_recurring_class": true,
     "is_special_event": false,
     "language_free": false,
-    "language_note": "Instructions in Dutch",
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -95719,7 +95807,7 @@
   "f754360e3c": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "New Year celebration featuring live music, food market, dance, and children's activities.",
+    "blurb_en": "New Year's festival with live music, food market, children's entertainment, and dance workshops.",
     "category": "festival",
     "confidence": "high",
     "family_relevant": true,
@@ -95732,8 +95820,8 @@
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": true,
-    "language_note": "Event includes dance and food; some animations may require Dutch/French.",
+    "language_free": false,
+    "language_note": null,
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -95831,10 +95919,10 @@
   "f7b9b6bd28": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Monday lunch at Café Alcantara featuring pasta with gorgonzola and leek",
+    "blurb_en": "Monday lunch at a community café featuring homemade pasta and local products for gathering.",
     "category": "market_food",
     "confidence": "medium",
-    "family_relevant": false,
+    "family_relevant": true,
     "feature_tags": [
       "food"
     ],
@@ -95848,13 +95936,13 @@
     "price_max_eur": 10,
     "price_min_eur": 10,
     "price_type": "paid",
-    "primary_language": "nl"
+    "primary_language": "multi"
   },
   "f7c0e91445": {
     "age_max": 11,
     "age_min": 0,
-    "blurb_en": "Listen to cozy Christmas stories and have your stuffed animal sleep over at the library.",
-    "category": "storytelling",
+    "blurb_en": "Cozy Christmas story and stuffed animal sleepover party at the library.",
+    "category": "library_workshop",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -95865,7 +95953,7 @@
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": false,
-    "language_note": null,
+    "language_note": "Storytelling in Dutch",
     "model": "claude-haiku-4-5-20251001",
     "price_max_eur": 0,
     "price_min_eur": 0,
@@ -96007,8 +96095,8 @@
   "f87d0e84d0": {
     "age_max": 99,
     "age_min": 1,
-    "blurb_en": "Christmas market with stalls, food, drinks and festive atmosphere on the marketplace",
-    "category": "festival",
+    "blurb_en": "Christmas market with gift stalls, food, festive lights and Christmas music.",
+    "category": "market_food",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -96019,11 +96107,11 @@
     "indoor_outdoor": "outdoor",
     "is_recurring_class": false,
     "is_special_event": true,
-    "language_free": false,
+    "language_free": true,
     "language_note": null,
     "model": "claude-haiku-4-5-20251001",
-    "price_max_eur": 0,
-    "price_min_eur": 0,
+    "price_max_eur": null,
+    "price_min_eur": null,
     "price_type": "free",
     "primary_language": "nl"
   },
@@ -96256,7 +96344,7 @@
   "f93ae4197a": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Watch AB InBev Leuven Bears play basketball against Okapi Aalst at this competitive match.",
+    "blurb_en": "Professional basketball game featuring the Leuven Bears in the BNXT League",
     "category": "sports_active",
     "confidence": "high",
     "family_relevant": true,
@@ -97219,11 +97307,11 @@
     "primary_language": "nl"
   },
   "fb8d3deccd": {
-    "age_max": 3,
+    "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Parent information session on school registration for 2027-2028 intake.",
+    "blurb_en": "Information session for parents about enrolling children in Dutch-language schools in Brussels.",
     "category": "other",
-    "confidence": "medium",
+    "confidence": "high",
     "family_relevant": false,
     "feature_tags": [],
     "hash": "f839602fbfc1",
@@ -97305,8 +97393,8 @@
   "fbd2a8b644": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Christmas market at Castle La Motte with food, drink and fishing activities for children.",
-    "category": "market_food",
+    "blurb_en": "Christmas market at castle with food, drinks, and fishing game for children.",
+    "category": "festival",
     "confidence": "high",
     "family_relevant": true,
     "feature_tags": [
@@ -97314,7 +97402,7 @@
       "food"
     ],
     "hash": "892b2f44f50a",
-    "indoor_outdoor": "outdoor",
+    "indoor_outdoor": "both",
     "is_recurring_class": false,
     "is_special_event": true,
     "language_free": true,
@@ -97933,9 +98021,9 @@
   "fd26bb2b93": {
     "age_max": 99,
     "age_min": 0,
-    "blurb_en": "Annual pancake and croquette festival supporting a sports club for children and adults with disabilities.",
+    "blurb_en": "Pancake and croquette festival fundraiser with takeaway or dine-in options.",
     "category": "market_food",
-    "confidence": "high",
+    "confidence": "medium",
     "family_relevant": true,
     "feature_tags": [
       "food"
@@ -98329,7 +98417,7 @@
   "fde16e34f6": {
     "age_max": 7,
     "age_min": 2,
-    "blurb_en": "Weekly story time for toddlers at the library.",
+    "blurb_en": "Weekly library story hour for toddlers with tales adapted to their listening level.",
     "category": "storytelling",
     "confidence": "high",
     "family_relevant": true,
