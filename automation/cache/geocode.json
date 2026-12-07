@@ -95,6 +95,10 @@
     "lat": 50.0694412,
     "lng": 4.3455377
   },
+  "Auderghem Cultural Centre Brussels (Auderghem) België": {
+    "lat": null,
+    "lng": null
+  },
   "August van de Wielelei 4, 2100 Deurne": {
     "lat": 51.2184025,
     "lng": 4.4760099
@@ -154,6 +158,10 @@
   "Beeldstraat 15, 9100 Sint-Niklaas": {
     "lat": 51.1675872,
     "lng": 4.1944137
+  },
+  "Belgium België": {
+    "lat": 50.8881586,
+    "lng": 4.4595723
   },
   "België": {
     "lat": 50.6402809,
@@ -263,6 +271,14 @@
     "lat": null,
     "lng": null
   },
+  "Braine-le-Château België": {
+    "lat": 50.6827864,
+    "lng": 4.2669864
+  },
+  "Braine-le-Château historic centre Braine-le-Château België": {
+    "lat": null,
+    "lng": null
+  },
   "Bredabaan 967, 2930 Brasschaat": {
     "lat": 51.3199034,
     "lng": 4.5188752
@@ -282,6 +298,10 @@
   "Bruggestraat, 8820 Torhout": {
     "lat": 51.0691975,
     "lng": 3.1039876
+  },
+  "Brussels (Auderghem) België": {
+    "lat": 50.8240703,
+    "lng": 4.3988218
   },
   "Brussels (Wezembeek-Oppem) België": {
     "lat": 50.8314872,
@@ -304,6 +324,10 @@
     "lng": 4.3378542
   },
   "Brussels Expo, Palais 2 Brussels België": {
+    "lat": null,
+    "lng": null
+  },
+  "Brussels Library (SHAPE/community venue) Brussels België": {
     "lat": null,
     "lng": null
   },
@@ -330,6 +354,10 @@
   "Bukenberg 45, 2491 Olmen (Balen)": {
     "lat": 51.1269543,
     "lng": 5.1461651
+  },
+  "CC Het Perron Ypres België": {
+    "lat": 50.8490961,
+    "lng": 2.8761334
   },
   "Canadaring 41, 8310 Assebroek": {
     "lat": 51.1893393,
@@ -412,6 +440,14 @@
     "lng": 5.0416396
   },
   "Circus tent venue 's-Hertogenbosch area (near Belgian border, check relevance) België": {
+    "lat": null,
+    "lng": null
+  },
+  "Cirque Royal / Koninklijk Circus Brussels België": {
+    "lat": 50.8488589,
+    "lng": 4.3660191
+  },
+  "City centre & Operaplein Antwerp België": {
     "lat": null,
     "lng": null
   },
@@ -647,6 +683,10 @@
     "lat": 51.3589854,
     "lng": 3.3503698
   },
+  "Grand Place area Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Grand-Place / Bourse / Marché aux Poissons Brussels België": {
     "lat": null,
     "lng": null
@@ -662,6 +702,14 @@
   "Grand-Place Mons België": {
     "lat": 50.4544643,
     "lng": 3.9522767
+  },
+  "Grand-Place and city centre Brussels België": {
+    "lat": null,
+    "lng": null
+  },
+  "Grand-Place de Binche Binche België": {
+    "lat": 50.4105422,
+    "lng": 4.1653189
   },
   "Grand-Place, 7000 Mons": {
     "lat": 50.4544643,
@@ -687,9 +735,17 @@
     "lat": null,
     "lng": null
   },
+  "Grote Markt / Groenplaats Antwerp België": {
+    "lat": null,
+    "lng": null
+  },
   "Grote Markt 34, 8900 Ypres": {
     "lat": 50.8515241,
     "lng": 2.8861137
+  },
+  "Grote Markt Aalst Aalst België": {
+    "lat": 50.9386092,
+    "lng": 4.0383013
   },
   "Hanzestedenplaats 1, 2000 Antwerp": {
     "lat": 51.2289354,
@@ -710,6 +766,10 @@
   "Historic centre Bruges België": {
     "lat": 51.2101679,
     "lng": 3.2270891
+  },
+  "Historic centre Ghent België": {
+    "lat": null,
+    "lng": null
   },
   "Historic centre of Bruges Bruges België": {
     "lat": 51.2101679,
@@ -879,6 +939,10 @@
     "lat": null,
     "lng": null
   },
+  "Le Botanique Brussels België": {
+    "lat": 50.8549273,
+    "lng": 4.3652033
+  },
   "Le Grognon (confluence Sambre-Meuse) Namur België": {
     "lat": null,
     "lng": null
@@ -963,6 +1027,10 @@
     "lat": 51.0593803,
     "lng": 3.7291541
   },
+  "Minnewaterpark Bruges België": {
+    "lat": 51.1995891,
+    "lng": 3.225496
+  },
   "Montevideostraat 3, 2000 Antwerp": {
     "lat": 51.2333316,
     "lng": 4.4034124
@@ -970,6 +1038,10 @@
   "Museum of Natural Sciences Brussel België": {
     "lat": 50.8365093,
     "lng": 4.3764944
+  },
+  "NOVUM Etterbeek (Brussels) België": {
+    "lat": 50.8338391,
+    "lng": 4.4074541
   },
   "Namur België": {
     "lat": 50.4665284,
@@ -1135,6 +1207,10 @@
     "lat": 50.6447297,
     "lng": 5.5730821
   },
+  "Place Saint-Lambert and surroundings Liège België": {
+    "lat": null,
+    "lng": null
+  },
   "Place Sainte-Catherine & Place de Brouckère Brussels België": {
     "lat": null,
     "lng": null
@@ -1154,6 +1230,10 @@
   "Place d'Armes Namur België": {
     "lat": 50.4631583,
     "lng": 4.8674741
+  },
+  "Place de l'Ange and city centre Namur België": {
+    "lat": null,
+    "lng": null
   },
   "Place de l'Atomium 1, 1020 Brussels": {
     "lat": 50.8950214,
@@ -1206,6 +1286,10 @@
   "Plopsa Coo Stavelot België": {
     "lat": 50.3951064,
     "lng": 5.873066
+  },
+  "Plopsa Indoor Hasselt Hasselt België": {
+    "lat": 50.9326711,
+    "lng": 5.3625013
   },
   "Plopsa Station Antwerp Antwerpen België": {
     "lat": 51.213401,
@@ -1483,6 +1567,10 @@
     "lat": 50.1918138,
     "lng": 5.8422636
   },
+  "Sint-Baafsplein area Ghent België": {
+    "lat": null,
+    "lng": null
+  },
   "Sint-Baafsplein, Korenmarkt and surrounding squares Ghent België": {
     "lat": null,
     "lng": null
@@ -1530,6 +1618,10 @@
   "Sportpaleis Antwerp België": {
     "lat": 51.2318372,
     "lng": 4.4409059
+  },
+  "Stadsschouwburg Antwerpen / Capitole Gent Antwerp België": {
+    "lat": null,
+    "lng": null
   },
   "Stadsschouwburg Antwerpen Antwerp België": {
     "lat": 51.2157136,
@@ -1587,6 +1679,10 @@
     "lat": 50.8665091,
     "lng": 4.3470849
   },
+  "Tour & Taxis area Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Touring production, various venues Antwerp België": {
     "lat": null,
     "lng": null
@@ -1594,6 +1690,10 @@
   "Tournai": {
     "lat": 50.6056458,
     "lng": 3.3878179
+  },
+  "Town centre Binche België": {
+    "lat": null,
+    "lng": null
   },
   "Trassersweg 347, 1120 Neder-Over-Heembeek": {
     "lat": 50.9037977,
@@ -1615,6 +1715,10 @@
     "lat": null,
     "lng": null
   },
+  "Various Brussels museums Brussels België": {
+    "lat": null,
+    "lng": null
+  },
   "Various Brussels venues Brussels België": {
     "lat": null,
     "lng": null
@@ -1628,6 +1732,14 @@
     "lng": null
   },
   "Various theatres and cultural centres Brussels België": {
+    "lat": null,
+    "lng": null
+  },
+  "Various venues (Beat-tickets listing) Belgium België": {
+    "lat": null,
+    "lng": null
+  },
+  "Various venues across Brussels Brussels België": {
     "lat": null,
     "lng": null
   },
