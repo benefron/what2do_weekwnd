@@ -31,6 +31,10 @@
     "lat": 50.9383226,
     "lng": 4.0392147
   },
+  "Aalst city centre Aalst België": {
+    "lat": null,
+    "lng": null
+  },
   "Aarsele, 8700 Tielt": {
     "lat": 50.9845,
     "lng": 3.4185022
@@ -199,6 +203,10 @@
     "lat": 50.4103004,
     "lng": 4.165163
   },
+  "Binche city centre Binche België": {
+    "lat": null,
+    "lng": null
+  },
   "Blegny-Mine Blegny België": {
     "lat": 50.6871017,
     "lng": 5.7243044
@@ -340,6 +348,10 @@
     "lng": null
   },
   "Brussels city centre (Grand-Place, Bourse, Marché aux Poissons) Brussels België": {
+    "lat": null,
+    "lng": null
+  },
+  "Brussels city centre (Grand-Place, Fish Market, Sainte-Catherine) Brussels België": {
     "lat": null,
     "lng": null
   },
@@ -650,6 +662,10 @@
   "Gaasbeek (Lennik) België": {
     "lat": 50.7998868,
     "lng": 4.1890089
+  },
+  "Gare Maritime, Tour & Taxis Brussels België": {
+    "lat": 50.8651841,
+    "lng": 4.3455258
   },
   "Gembloux België": {
     "lat": 50.5597273,
@@ -1046,6 +1062,10 @@
   "Namur België": {
     "lat": 50.4665284,
     "lng": 4.8661892
+  },
+  "Namur city centre Namur België": {
+    "lat": null,
+    "lng": null
   },
   "Natuurpark De Balokken Wervik België": {
     "lat": null,
@@ -1619,6 +1639,10 @@
     "lat": 51.2318372,
     "lng": 4.4409059
   },
+  "St Salvator's Cathedral Bruges België": {
+    "lat": 51.2054667,
+    "lng": 3.2215173
+  },
   "Stadsschouwburg Antwerpen / Capitole Gent Antwerp België": {
     "lat": null,
     "lng": null
@@ -1698,6 +1722,10 @@
   "Trassersweg 347, 1120 Neder-Over-Heembeek": {
     "lat": 50.9037977,
     "lng": 4.3887536
+  },
+  "Trixxo Theater Hasselt België": {
+    "lat": 50.9336911,
+    "lng": 5.3648211
   },
   "Vaartstraat 7, 8902 Ieper": {
     "lat": 50.8226233,
